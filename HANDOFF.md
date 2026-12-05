@@ -40,7 +40,8 @@ G1 is done in simulation: all 20 chosen test motions pass the stress tests up to
 **W&B-free mode (2026-12-04).** The repo copies of `delta/eval_tracking.py` and `deploy/deploy_check.py`
 accept `--run-config <json>` instead of `--wandb-path` (configs: `checkpoints/lr25gj5b_it319k/run_config.json`,
 `results/run_configs/`). The JSON-loaded config was checked equal to the W&B one; the GPU end-to-end test
-(`~/smo_eval/deploy/test_runconfig.sh`, W&B deliberately unreachable) runs after job 25000157. Live copies of both
+(`deploy/test_runconfig.sh`, W&B deliberately unreachable) PASSED on 2026-12-05 (job 25001138): 20 clips, max
+return difference 0.0004 vs the full eval, same pass/fail on every clip. Live copies of both
 scripts were synced with the repo on 2026-12-04 (plus the fix for > 5 clips in the ONNX closed loop).
 
 **Live copies vs this repo.** The scripts in this repo are copies. The copies that jobs actually ran, with
@@ -88,8 +89,8 @@ mirror any change in both places.
 
 ## Next steps
 
-1. W&B-free end-to-end GPU test (`deploy/test_runconfig.sh`) is chained to run after job 25000157; check its log
-   (`~/smo_eval/deploy/LOGPATH_RUNCONFIG`) for `[test] PASS`, then note it here.
+1. Set-4 test (7 showcase clips 21-27) is chained after the W&B test; `deploy/set4/after_set4.sh` then updates
+   both motion lists and the GitHub Pages report and pushes. Check `~/smo_eval/logs/after_set4.out`.
 2. Robot side: build the goal window (10 reference frames at t + 5k from `reference.npz`) and the observation
    exactly as in each clip's `deploy_contract.json`; keep end-to-end latency ≤ 20 ms. The stock mjlab/BeyondMimic
    tracking controller does not build this goal window.
