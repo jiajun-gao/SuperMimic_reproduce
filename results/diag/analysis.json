@@ -1,0 +1,1054 @@
+{
+ "A_sets": {
+  "all": 142218,
+  "appE_flagged_all": 4944,
+  "aligned_names": 129672,
+  "appE_flagged_in_aligned": 218,
+  "final": 129454,
+  "final_in_train": 127530,
+  "paper": {
+   "names": 129667,
+   "appE_removed": 153,
+   "final": 129514
+  },
+  "flag_kinds_in_aligned": {
+   "appE_elevated": 124,
+   "appE_penetration": 44,
+   "appE_floating_feet": 124
+  }
+ },
+ "A_bench": {
+  "d3chonww_it68k": {
+   "fails": 105,
+   "fails_trained_on": 94,
+   "mean_return": 0.944,
+   "groups": {
+    "all other": 60,
+    "crossed legs": 2,
+    "lying/standing up": 7,
+    "fire-in-the-hole": 4,
+    "flips": 22,
+    "side rolls": 10
+   },
+   "fail_names": [
+    "bump_into_small_obstacle_kick_walk_look_right_270_R_003__A461",
+    "crossed_legs_R_001__A430",
+    "crossed_legs_R_001__A432_M",
+    "crouch_ff_stop_270_001__A125",
+    "crouch_ff_stop_270_002__A125_M",
+    "crouch_ff_stop_270_R_002__A195_M",
+    "dance_basic_chaines_270_R_fast_002__A306_M",
+    "dance_basic_slide_270_R_loop_fast_001__A322_M",
+    "dance_hiphop_power_step_variation_R_001__A313",
+    "dance_hiphop_scooby_doo_R_fast_001__A316",
+    "dance_retro_dancing_in_the_rain_R_001__A314_M",
+    "dance_retro_dancing_in_the_rain_R_002__A313_M",
+    "dance_retro_dancing_in_the_rain_R_fast_001__A313_M",
+    "dance_retro_dancing_in_the_rain_R_fast_002__A313_M",
+    "faint_R_001__A457",
+    "faint_stand_up_lying_R_001__A495",
+    "faint_stand_up_lying_R_001__A495_M",
+    "fetal_position_R_001__A430_M",
+    "fetal_position_R_001__A431_M",
+    "fire_in_the_hole_270_R_001__A474",
+    "fire_in_the_hole_360_R_003__A472",
+    "fire_in_the_hole_360_R_003__A474",
+    "fire_in_the_hole_360_R_003__A474_M",
+    "flip_090_001__A304",
+    "flip_090_001__A304_M",
+    "flip_090_002__A304",
+    "flip_090_002__A304_M",
+    "flip_090_003__A304",
+    "flip_090_003__A304_M",
+    "flip_180_R_003__A304",
+    "flip_180_R_003__A304_M",
+    "flip_180_R_005__A416",
+    "flip_180_R_006__A304",
+    "flip_360_001__A415",
+    "flip_360_001__A415_M",
+    "flip_360_002__A304",
+    "flip_360_002__A304_M",
+    "flip_360_004__A415",
+    "flip_360_008__A416",
+    "flip_360_008__A416_M",
+    "flip_360_009__A416",
+    "flip_360_009__A416_M",
+    "flip_360_011__A416",
+    "flip_360_011__A416_M",
+    "flip_360_hero_landing_001__A304",
+    "high_jump_R_001__A309_M",
+    "high_jump_R_002__A374",
+    "high_jump_R_002__A374_M",
+    "high_jump_R_003__A374",
+    "high_jump_R_003__A374_M",
+    "high_jump_full_turn_R_opt_1_001__A479",
+    "hook_jump_off_wall_R_001__A304",
+    "hook_jump_off_wall_R_001__A304_M",
+    "hook_jump_off_wall_R_002__A304",
+    "hook_jump_off_wall_R_002__A304_M",
+    "hook_jump_off_wall_R_003__A304",
+    "hook_jump_off_wall_R_003__A304_M",
+    "hook_jump_off_wall_R_101__A305",
+    "hook_jump_off_wall_R_101__A305_M",
+    "inchworm_001__A359_M",
+    "inchworm_001__A360",
+    "inchworm_001__A360_M",
+    "inchworm_001__A362_M",
+    "inchworm_002__A360_M",
+    "inchworm_002__A361_M",
+    "inchworm_003__A359_M",
+    "inchworm_003__A360_M",
+    "inchworm_003__A361_M",
+    "injured_R_leg_walk_ff_loop_270_001__A169",
+    "injured_R_leg_walk_ff_loop_270_004__A172_M",
+    "kick_back_001__A493_M",
+    "kneeling_start_004__A023_M",
+    "kneeling_stop_001__A026",
+    "kneeling_stop_001__A026_M",
+    "kneeling_stop_002__A035",
+    "kneeling_stop_002__A035_M",
+    "on_the_edge_003__A414_M",
+    "pels_air_punch_001__A494",
+    "pels_air_punch_001__A495_M",
+    "reach_jump_R_001__A314",
+    "reach_jump_R_002__A222",
+    "reach_jump_R_002__A349",
+    "reach_jump_R_002__A378",
+    "reach_jump_R_003__A222",
+    "reach_jump_R_004__A306",
+    "rest_R_001__A428_M",
+    "run_fall_R_001__A533_M",
+    "side_roll_R_001__A304",
+    "side_roll_R_001__A305",
+    "side_roll_R_002__A304",
+    "side_roll_R_002__A305",
+    "side_roll_R_002__A415",
+    "side_roll_R_003__A304",
+    "side_roll_R_003__A305",
+    "side_roll_R_003__A415",
+    "side_roll_R_003__A416",
+    "side_roll_R_004__A415",
+    "spider_crawl_R_001__A362",
+    "spread_out_R_001__A428_M",
+    "stand_up_lying_side_R_002__A472",
+    "stand_up_lying_stomach_R_002__A474",
+    "stand_up_lying_stomach_R_002__A474_M",
+    "stand_up_lying_stomach_R_002__A475",
+    "stand_up_lying_stomach_R_002__A475_M",
+    "walk_sideway_right_loop_001__A025_M"
+   ]
+  },
+  "lr25gj5b_it100k": {
+   "fails": 164,
+   "fails_trained_on": 148,
+   "mean_return": 0.9466,
+   "groups": {
+    "all other": 99,
+    "broad jumps": 2,
+    "crossed legs": 6,
+    "lying/standing up": 21,
+    "fire-in-the-hole": 2,
+    "flips": 31,
+    "side rolls": 3
+   },
+   "fail_names": [
+    "avoid_obstacle_jump_run_ff_180_R_002__A501",
+    "avoid_obstacle_jump_run_ff_180_R_002__A501_M",
+    "broad_jump_003__A359",
+    "broad_jump_003__A362_M",
+    "burpee_003__A361",
+    "crossed_legs_R_001__A428",
+    "crossed_legs_R_001__A431_M",
+    "crossed_legs_R_001__A432_M",
+    "crouch_ff_stop_270_002__A125_M",
+    "dance_click_002__A464",
+    "dance_retro_dancing_in_the_rain_R_001__A313",
+    "dance_retro_dancing_in_the_rain_R_002__A313_M",
+    "dance_retro_dancing_in_the_rain_R_fast_001__A313",
+    "dance_vouge_give_them_a_run_270_R_002__A317_M",
+    "dozing_cross_legged_R_001__A428",
+    "dozing_cross_legged_R_001__A429_M",
+    "dozing_cross_legged_R_001__A432_M",
+    "faint_stand_up_lying_R_001__A492_M",
+    "faint_stand_up_lying_R_001__A493",
+    "faint_stand_up_lying_R_001__A493_M",
+    "faint_stand_up_lying_R_001__A494",
+    "faint_stand_up_lying_R_001__A495",
+    "faint_stand_up_lying_R_001__A495_M",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A472",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A472_M",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A473",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A473_M",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A474",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A474_M",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A475",
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A475_M",
+    "faint_stand_up_lying_side_R_001__A493_M",
+    "faint_stand_up_lying_side_R_001__A494",
+    "faint_stand_up_lying_side_R_001__A494_M",
+    "faint_stand_up_lying_side_R_001__A495_M",
+    "fetal_position_R_001__A431_M",
+    "fetal_position_R_002__A428_M",
+    "fetal_position_R_002__A431_M",
+    "fire_in_the_hole_270_R_001__A474_M",
+    "fire_in_the_hole_360_R_003__A474_M",
+    "flip_090_001__A304",
+    "flip_090_002__A304",
+    "flip_090_003__A304",
+    "flip_090_003__A304_M",
+    "flip_180_R_003__A304",
+    "flip_360_001__A304",
+    "flip_360_001__A304_M",
+    "flip_360_001__A305",
+    "flip_360_001__A305_M",
+    "flip_360_001__A415",
+    "flip_360_001__A415_M",
+    "flip_360_002__A304",
+    "flip_360_002__A304_M",
+    "flip_360_002__A305",
+    "flip_360_002__A305_M",
+    "flip_360_004__A304",
+    "flip_360_004__A304_M",
+    "flip_360_004__A415",
+    "flip_360_004__A415_M",
+    "flip_360_008__A416",
+    "flip_360_008__A416_M",
+    "flip_360_009__A416",
+    "flip_360_009__A416_M",
+    "flip_360_011__A416",
+    "flip_360_011__A416_M",
+    "flip_360_hero_landing_001__A304",
+    "flip_360_hero_landing_001__A304_M",
+    "flip_360_hero_landing_002__A304",
+    "flip_360_hero_landing_002__A304_M",
+    "flip_360_hero_landing_003__A304",
+    "flip_360_hero_landing_003__A304_M",
+    "high_jump_R_001__A280",
+    "high_jump_R_001__A295_M",
+    "high_jump_R_001__A300_M",
+    "high_jump_R_001__A308",
+    "high_jump_R_001__A308_M",
+    "high_jump_R_001__A343_M",
+    "high_jump_R_001__A360",
+    "high_jump_R_001__A362",
+    "high_jump_R_001__A381_M",
+    "high_jump_R_002__A295",
+    "high_jump_R_002__A295_M",
+    "high_jump_R_002__A300_M",
+    "high_jump_R_002__A308",
+    "high_jump_R_002__A317",
+    "high_jump_R_002__A343",
+    "high_jump_R_002__A349",
+    "high_jump_R_002__A349_M",
+    "high_jump_R_002__A360_M",
+    "high_jump_R_002__A374_M",
+    "high_jump_R_002__A381",
+    "high_jump_R_003__A280_M",
+    "high_jump_R_003__A306",
+    "high_jump_R_003__A306_M",
+    "high_jump_R_003__A360",
+    "high_jump_R_003__A414",
+    "high_jump_R_004__A309",
+    "high_jump_full_turn_R_opt_1_002__A479_M",
+    "hook_jump_off_wall_R_001__A304",
+    "hook_jump_off_wall_R_001__A304_M",
+    "hook_jump_off_wall_R_002__A304",
+    "hook_jump_off_wall_R_002__A304_M",
+    "hook_jump_off_wall_R_003__A304",
+    "hook_jump_off_wall_R_003__A304_M",
+    "hook_jump_off_wall_R_101__A305",
+    "hook_jump_off_wall_R_101__A305_M",
+    "ib_dodge_up_R_001__A437",
+    "inchworm_001__A360",
+    "inchworm_001__A361_M",
+    "inchworm_001__A362",
+    "inchworm_002__A360",
+    "inchworm_003__A360",
+    "inchworm_003__A361",
+    "inchworm_003__A362_M",
+    "jog_avoid_bump_spin_270_R_001__A414_M",
+    "jog_avoid_bump_spin_270_R_002__A414_M",
+    "jog_avoid_bump_spin_270_R_004__A167_M",
+    "jog_avoid_bump_spin_270_R_012__A187_M",
+    "jog_avoid_bump_spin_270_R_013__A187",
+    "jog_ff_loop_315_R_003__A238_M",
+    "jog_ff_start_270_R_get_here_both_hands_R_on_all_fours_idle_R_002__A472",
+    "kneeling_stop_001__A053",
+    "kneeling_stop_002__A035",
+    "kneeling_stop_003__A053",
+    "kneeling_stop_003__A097",
+    "krakowiak_R_003__A100_M",
+    "krakowiak_R_003__A101",
+    "mohak_forward_loop_002__A125_M",
+    "pels_air_punch_001__A494",
+    "pels_air_punch_001__A495_M",
+    "reach_jump_R_002__A349",
+    "reach_jump_R_002__A378",
+    "reach_jump_R_002__A379_M",
+    "reach_jump_R_002__A392",
+    "reach_jump_R_004__A306",
+    "rest_R_001__A428",
+    "rest_R_001__A428_M",
+    "rest_R_001__A429",
+    "rest_R_001__A431",
+    "rest_R_001__A431_M",
+    "run_fall_R_001__A533_M",
+    "show_bicep_R_on_all_fours_360_start_R_idle_right_R_002__A473",
+    "side_roll_R_001__A305_M",
+    "side_roll_R_003__A304_M",
+    "side_roll_R_003__A305_M",
+    "spread_out_R_001__A428",
+    "spread_out_R_001__A428_M",
+    "spread_out_R_001__A429_M",
+    "spread_out_R_001__A430",
+    "spread_out_R_001__A431",
+    "spread_out_R_001__A431_M",
+    "spread_out_R_001__A432",
+    "spread_out_R_001__A432_M",
+    "stand_up_lying_R_002__A472",
+    "stand_up_lying_R_002__A475",
+    "stand_up_lying_side_R_002__A475",
+    "toxic_gas_death_side_R_001__A469_M",
+    "turn_crawl_360_004__A131_M",
+    "turn_crawl_360_R_003__A216_M",
+    "turn_run_270_R_001__A349",
+    "vault_over_R_001__A533",
+    "vault_over_R_001__A533_M",
+    "vault_over_R_003__A533_M",
+    "warm_up_legs_R_003__A359"
+   ]
+  },
+  "lr25gj5b_it319k": {
+   "fails": 21,
+   "fails_trained_on": 9,
+   "mean_return": 0.9649,
+   "groups": {
+    "lying/standing up": 1,
+    "flips": 1,
+    "all other": 19
+   },
+   "fail_names": [
+    "faint_stand_up_lying_R_001__A495",
+    "flip_360_009__A416",
+    "high_jump_R_001__A295_M",
+    "high_jump_R_002__A317",
+    "high_jump_R_002__A374",
+    "high_jump_R_003__A374_M",
+    "hook_jump_off_wall_R_001__A304",
+    "hook_jump_off_wall_R_001__A304_M",
+    "hook_jump_off_wall_R_002__A304",
+    "hook_jump_off_wall_R_002__A304_M",
+    "hook_jump_off_wall_R_003__A304",
+    "hook_jump_off_wall_R_003__A304_M",
+    "hook_jump_off_wall_R_101__A305",
+    "hook_jump_off_wall_R_101__A305_M",
+    "kick_back_001__A492_M",
+    "kneeling_stop_002__A035",
+    "rest_R_001__A428",
+    "street_avoid_car_360_walk_R_003__A432",
+    "vault_over_R_001__A533_M",
+    "vault_over_R_003__A533",
+    "vault_over_R_003__A533_M"
+   ]
+  }
+ },
+ "B_sweep": {
+  "v25": {
+   "iteration_k": 25,
+   "hours_h200": 0.76,
+   "aligned_fails_known": 139,
+   "train_fails_known": 328,
+   "controls_failed": [
+    2,
+    1000
+   ],
+   "aligned_fails_est": 395.4,
+   "train_groups": {
+    "handstand": [
+     26,
+     162
+    ],
+    "cartwheel": [
+     24,
+     48
+    ],
+    "monkey_jump": [
+     24,
+     24
+    ],
+    "safety_roll": [
+     22,
+     48
+    ],
+    "side_roll": [
+     14,
+     14
+    ],
+    "flip_": [
+     48,
+     48
+    ],
+    "high_jump": [
+     11,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     35,
+     38
+    ],
+    "kneeling": [
+     4,
+     20
+    ],
+    "lying": [
+     21,
+     29
+    ]
+   },
+   "mean_return_controls": 0.9163
+  },
+  "v50": {
+   "iteration_k": 50,
+   "hours_h200": 1.53,
+   "aligned_fails_known": 112,
+   "train_fails_known": 305,
+   "controls_failed": [
+    0,
+    1000
+   ],
+   "aligned_fails_est": 112.0,
+   "train_groups": {
+    "handstand": [
+     79,
+     162
+    ],
+    "cartwheel": [
+     11,
+     48
+    ],
+    "monkey_jump": [
+     8,
+     24
+    ],
+    "safety_roll": [
+     21,
+     48
+    ],
+    "side_roll": [
+     12,
+     14
+    ],
+    "flip_": [
+     38,
+     48
+    ],
+    "high_jump": [
+     8,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     31,
+     38
+    ],
+    "kneeling": [
+     1,
+     20
+    ],
+    "lying": [
+     16,
+     29
+    ]
+   },
+   "mean_return_controls": 0.9323
+  },
+  "v100": {
+   "iteration_k": 100,
+   "hours_h200": 3.05,
+   "aligned_fails_known": 164,
+   "train_fails_known": 291,
+   "controls_failed": [
+    0,
+    1000
+   ],
+   "aligned_fails_est": 164.0,
+   "train_groups": {
+    "handstand": [
+     20,
+     162
+    ],
+    "cartwheel": [
+     10,
+     48
+    ],
+    "monkey_jump": [
+     7,
+     24
+    ],
+    "safety_roll": [
+     18,
+     48
+    ],
+    "side_roll": [
+     3,
+     14
+    ],
+    "flip_": [
+     35,
+     48
+    ],
+    "high_jump": [
+     27,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     25,
+     38
+    ],
+    "kneeling": [
+     4,
+     20
+    ],
+    "lying": [
+     23,
+     29
+    ]
+   },
+   "mean_return_controls": 0.9473
+  },
+  "v150": {
+   "iteration_k": 150,
+   "hours_h200": 4.58,
+   "aligned_fails_known": 48,
+   "train_fails_known": 119,
+   "controls_failed": [
+    0,
+    1000
+   ],
+   "aligned_fails_est": 48.0,
+   "train_groups": {
+    "handstand": [
+     7,
+     162
+    ],
+    "cartwheel": [
+     4,
+     48
+    ],
+    "monkey_jump": [
+     4,
+     24
+    ],
+    "safety_roll": [
+     8,
+     48
+    ],
+    "side_roll": [
+     1,
+     14
+    ],
+    "flip_": [
+     10,
+     48
+    ],
+    "high_jump": [
+     9,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     24,
+     38
+    ],
+    "kneeling": [
+     3,
+     20
+    ],
+    "lying": [
+     3,
+     29
+    ]
+   },
+   "mean_return_controls": 0.954
+  },
+  "v200": {
+   "iteration_k": 200,
+   "hours_h200": 6.11,
+   "aligned_fails_known": 27,
+   "train_fails_known": 93,
+   "controls_failed": [
+    0,
+    1000
+   ],
+   "aligned_fails_est": 27.0,
+   "train_groups": {
+    "handstand": [
+     2,
+     162
+    ],
+    "cartwheel": [
+     2,
+     48
+    ],
+    "monkey_jump": [
+     1,
+     24
+    ],
+    "safety_roll": [
+     14,
+     48
+    ],
+    "side_roll": [
+     0,
+     14
+    ],
+    "flip_": [
+     5,
+     48
+    ],
+    "high_jump": [
+     1,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     24,
+     38
+    ],
+    "kneeling": [
+     0,
+     20
+    ],
+    "lying": [
+     2,
+     29
+    ]
+   },
+   "mean_return_controls": 0.9596
+  },
+  "v250": {
+   "iteration_k": 250,
+   "hours_h200": 7.63,
+   "aligned_fails_known": 18,
+   "train_fails_known": 74,
+   "controls_failed": [
+    0,
+    1000
+   ],
+   "aligned_fails_est": 18.0,
+   "train_groups": {
+    "handstand": [
+     2,
+     162
+    ],
+    "cartwheel": [
+     0,
+     48
+    ],
+    "monkey_jump": [
+     0,
+     24
+    ],
+    "safety_roll": [
+     4,
+     48
+    ],
+    "side_roll": [
+     0,
+     14
+    ],
+    "flip_": [
+     1,
+     48
+    ],
+    "high_jump": [
+     2,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     25,
+     38
+    ],
+    "kneeling": [
+     1,
+     20
+    ],
+    "lying": [
+     1,
+     29
+    ]
+   },
+   "mean_return_controls": 0.9633
+  },
+  "v300": {
+   "iteration_k": 300,
+   "hours_h200": 9.16,
+   "aligned_fails_known": 17,
+   "train_fails_known": 71,
+   "controls_failed": [
+    0,
+    1000
+   ],
+   "aligned_fails_est": 17.0,
+   "train_groups": {
+    "handstand": [
+     1,
+     162
+    ],
+    "cartwheel": [
+     1,
+     48
+    ],
+    "monkey_jump": [
+     0,
+     24
+    ],
+    "safety_roll": [
+     5,
+     48
+    ],
+    "side_roll": [
+     0,
+     14
+    ],
+    "flip_": [
+     0,
+     48
+    ],
+    "high_jump": [
+     1,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     25,
+     38
+    ],
+    "kneeling": [
+     1,
+     20
+    ],
+    "lying": [
+     2,
+     29
+    ]
+   },
+   "mean_return_controls": 0.9648
+  },
+  "v319": {
+   "iteration_k": 319,
+   "hours_h200": 9.74,
+   "aligned_fails_known": 21,
+   "train_fails_known": 72,
+   "controls_failed": [
+    0,
+    1000
+   ],
+   "aligned_fails_est": 21.0,
+   "train_groups": {
+    "handstand": [
+     0,
+     162
+    ],
+    "cartwheel": [
+     0,
+     48
+    ],
+    "monkey_jump": [
+     0,
+     24
+    ],
+    "safety_roll": [
+     5,
+     48
+    ],
+    "side_roll": [
+     0,
+     14
+    ],
+    "flip_": [
+     1,
+     48
+    ],
+    "high_jump": [
+     4,
+     36
+    ],
+    "jump_to_shoulder_roll": [
+     24,
+     38
+    ],
+    "kneeling": [
+     1,
+     20
+    ],
+    "lying": [
+     1,
+     29
+    ]
+   },
+   "mean_return_controls": 0.965
+  }
+ },
+ "B_note": "eval subset = every clip failing in d3chonww/it100k/it319k (train or aligned names) + 1000 passing controls; a clip that fails only at an early checkpoint is seen only through the controls -> aligned_fails_est adds control_fail_rate x unseen aligned clips",
+ "CD_diag": {
+  "v319": {
+   "clips": 239,
+   "failed": 112,
+   "agree_with_full_eval": [
+    234,
+    239
+   ],
+   "phases": {
+    "initial pose / support": {
+     "n": 64,
+     "median_lead_s": 0.1,
+     "examples": [
+      "crutches_fall_down_R_001__A518",
+      "dancing_routine_V001_001__A214",
+      "dancing_routine_V001_001__A214_M",
+      "dancing_routine_V001_001__A215",
+      "dancing_routine_V001_001__A215_M",
+      "dancing_routine_V001_001__A216"
+     ]
+    },
+    "takeoff": {
+     "n": 32,
+     "median_lead_s": 0.27,
+     "examples": [
+      "choreography1_injured_L_leg_001__A008",
+      "choreography1_injured_R_leg_001__A005",
+      "choreography1_injured_R_leg_001__A005_M",
+      "choreography1_injured_R_leg_001__A008",
+      "choreography1_injured_R_leg_001__A008_M",
+      "choreography1_relax_001__A005"
+     ]
+    },
+    "hand support": {
+     "n": 7,
+     "median_lead_s": 0.28,
+     "examples": [
+      "crutch_rise_up_R_001__A518",
+      "faint_stand_up_lying_R_001__A495",
+      "rest_R_001__A428",
+      "safety_roll_315_L_003__A415",
+      "safety_roll_315_R_007__A234",
+      "safety_roll_315_R_009__A234"
+     ]
+    },
+    "flight": {
+     "n": 6,
+     "median_lead_s": 1.23,
+     "examples": [
+      "choreography1_injured_L_leg_001__A005",
+      "choreography1_injured_L_leg_001__A005_M",
+      "choreography1_injured_L_leg_001__A006",
+      "choreography1_injured_L_leg_001__A006_M",
+      "choreography1_injured_R_leg_001__A006",
+      "choreography1_injured_R_leg_001__A006_M"
+     ]
+    },
+    "low posture (kneel / lie)": {
+     "n": 2,
+     "median_lead_s": 1.7,
+     "examples": [
+      "crutch_rise_up_R_fast_001__A519",
+      "crutches_rise_up_R_002__A517"
+     ]
+    },
+    "upright stance": {
+     "n": 1,
+     "median_lead_s": 2.12,
+     "examples": [
+      "choreography1_injured_L_leg_001__A008_M"
+     ]
+    }
+   },
+   "phases_aligned_final": {
+    "flight": 0,
+    "takeoff": 6,
+    "upright stance": 0,
+    "hand support": 2,
+    "low posture (kneel / lie)": 0,
+    "initial pose / support": 1
+   },
+   "lead_s_median": 0.1,
+   "wm8": {
+    "root_z": {
+     "passing_median": 0.0002,
+     "fail_early_median": 0.0001,
+     "fail_pre_onset_median": 0.0006,
+     "frac_pre_gt_2x_early": 0.688
+    },
+    "root_pos": {
+     "passing_median": 0.0009,
+     "fail_early_median": 0.0005,
+     "fail_pre_onset_median": 0.001,
+     "frac_pre_gt_2x_early": 0.5
+    },
+    "tilt_gz": {
+     "passing_median": 0.0001,
+     "fail_early_median": 0.0,
+     "fail_pre_onset_median": 0.0001,
+     "frac_pre_gt_2x_early": 0.598
+    },
+    "joint_pos_rmse": {
+     "passing_median": 0.0039,
+     "fail_early_median": 0.0018,
+     "fail_pre_onset_median": 0.0039,
+     "frac_pre_gt_2x_early": 0.411
+    },
+    "joint_vel_rmse": {
+     "passing_median": 0.0812,
+     "fail_early_median": 0.0258,
+     "fail_pre_onset_median": 0.0522,
+     "frac_pre_gt_2x_early": 0.518
+    },
+    "root_linvel": {
+     "passing_median": 0.012,
+     "fail_early_median": 0.0054,
+     "fail_pre_onset_median": 0.0183,
+     "frac_pre_gt_2x_early": 0.67
+    }
+   }
+  },
+  "v100": {
+   "clips": 239,
+   "failed": 165,
+   "agree_with_full_eval": [
+    228,
+    239
+   ],
+   "phases": {
+    "initial pose / support": {
+     "n": 65,
+     "median_lead_s": 0.1,
+     "examples": [
+      "crutches_fall_down_R_001__A518",
+      "dancing_routine_V001_001__A214",
+      "dancing_routine_V001_001__A214_M",
+      "dancing_routine_V001_001__A215",
+      "dancing_routine_V001_001__A215_M",
+      "dancing_routine_V001_001__A216"
+     ]
+    },
+    "takeoff": {
+     "n": 58,
+     "median_lead_s": 0.32,
+     "examples": [
+      "choreography1_injured_L_leg_001__A008_M",
+      "choreography1_injured_R_leg_001__A005",
+      "choreography1_injured_R_leg_001__A005_M",
+      "choreography1_injured_R_leg_001__A006",
+      "choreography1_injured_R_leg_001__A008_M",
+      "choreography1_relax_001__A005"
+     ]
+    },
+    "hand support": {
+     "n": 10,
+     "median_lead_s": 0.56,
+     "examples": [
+      "crutch_rise_up_R_fast_001__A519",
+      "safety_roll_315_L_001__A416",
+      "safety_roll_315_R_009__A234",
+      "faint_stand_up_lying_side_R_001__A495_M",
+      "faint_stand_up_lying_R_001__A495_M",
+      "burpee_003__A361"
+     ]
+    },
+    "getting up": {
+     "n": 10,
+     "median_lead_s": 0.35,
+     "examples": [
+      "faint_stand_up_lying_side_R_001__A494_M",
+      "flip_360_001__A304_M",
+      "kneeling_stop_001__A053",
+      "flip_360_hero_landing_003__A304_M",
+      "kneeling_stop_003__A053",
+      "flip_360_hero_landing_001__A304"
+     ]
+    },
+    "low posture (kneel / lie)": {
+     "n": 8,
+     "median_lead_s": 0.54,
+     "examples": [
+      "crutches_rise_up_R_002__A517",
+      "safety_roll_315_R_009__A235",
+      "faint_stand_up_lying_puke_walk_ff_180_R_001__A473_M",
+      "faint_stand_up_lying_puke_walk_ff_180_R_001__A475_M",
+      "toxic_gas_death_side_R_001__A469_M",
+      "spread_out_R_001__A431_M"
+     ]
+    },
+    "flight": {
+     "n": 7,
+     "median_lead_s": 1.28,
+     "examples": [
+      "choreography1_injured_L_leg_001__A005",
+      "choreography1_injured_L_leg_001__A005_M",
+      "choreography1_injured_L_leg_001__A006",
+      "choreography1_injured_L_leg_001__A006_M",
+      "choreography1_injured_R_leg_001__A006_M",
+      "high_jump_R_001__A295_M"
+     ]
+    },
+    "upright stance": {
+     "n": 7,
+     "median_lead_s": 0.28,
+     "examples": [
+      "choreography1_injured_L_leg_001__A008",
+      "choreography1_injured_R_leg_001__A008",
+      "faint_stand_up_lying_R_001__A495",
+      "turn_run_270_R_001__A349",
+      "neutral_dancecard_object_interact_003__A538_M",
+      "neutral_dancecard_object_interact_003__A538"
+     ]
+    }
+   },
+   "phases_aligned_final": {
+    "flight": 1,
+    "upright stance": 3,
+    "takeoff": 33,
+    "hand support": 7,
+    "initial pose / support": 1,
+    "low posture (kneel / lie)": 6,
+    "getting up": 9
+   },
+   "lead_s_median": 0.26,
+   "wm8": {
+    "root_z": {
+     "passing_median": 0.0004,
+     "fail_early_median": 0.0005,
+     "fail_pre_onset_median": 0.0014,
+     "frac_pre_gt_2x_early": 0.57
+    },
+    "root_pos": {
+     "passing_median": 0.0016,
+     "fail_early_median": 0.0015,
+     "fail_pre_onset_median": 0.0038,
+     "frac_pre_gt_2x_early": 0.527
+    },
+    "tilt_gz": {
+     "passing_median": 0.0001,
+     "fail_early_median": 0.0001,
+     "fail_pre_onset_median": 0.0009,
+     "frac_pre_gt_2x_early": 0.648
+    },
+    "joint_pos_rmse": {
+     "passing_median": 0.0046,
+     "fail_early_median": 0.0034,
+     "fail_pre_onset_median": 0.0125,
+     "frac_pre_gt_2x_early": 0.545
+    },
+    "joint_vel_rmse": {
+     "passing_median": 0.0935,
+     "fail_early_median": 0.0459,
+     "fail_pre_onset_median": 0.1977,
+     "frac_pre_gt_2x_early": 0.752
+    },
+    "root_linvel": {
+     "passing_median": 0.0198,
+     "fail_early_median": 0.0186,
+     "fail_pre_onset_median": 0.0469,
+     "frac_pre_gt_2x_early": 0.539
+    }
+   }
+  }
+ }
+}

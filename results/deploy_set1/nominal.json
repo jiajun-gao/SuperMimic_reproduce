@@ -1,0 +1,75 @@
+{
+ "mode": "stress",
+ "condition": "nominal",
+ "condition_cfg": {
+  "dr": false,
+  "noise": false,
+  "delay": 0,
+  "push": null
+ },
+ "reps": 128,
+ "checkpoint": "/work/hdd/bjdf/jgao15/supermimic_official/logs/SuperMimic-GenCoord-G1/2026-11-25_15-40-42",
+ "seconds": 190.43888640403748,
+ "clips": {
+  "playing_recorder_R_003__A285": {
+   "frames": 2742,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.996416449546814,
+   "norm_return_min": 0.9964138269424438,
+   "drift_max_m_mean": 0.036132678389549255,
+   "drift_max_m_max": 0.03620855137705803,
+   "drift_end_m_mean": 0.00010046717943623662,
+   "peak_force_ratio_max": 0.38596194982528687,
+   "peak_force_top3": {
+    "robot/right_ankle_pitch_joint": 0.386,
+    "robot/left_ankle_pitch_joint": 0.333,
+    "robot/waist_pitch_joint": 0.197
+   },
+   "steps_any_force_gt95pct_mean": 0.0,
+   "peak_joint_vel_max": 4.170502185821533
+  },
+  "walk_randdir_relax_003__A005": {
+   "frames": 3428,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.9811931848526001,
+   "norm_return_min": 0.9809613823890686,
+   "drift_max_m_mean": 0.10549147427082062,
+   "drift_max_m_max": 0.10767854750156403,
+   "drift_end_m_mean": 0.00010049029515357688,
+   "peak_force_ratio_max": 0.8292799592018127,
+   "peak_force_top3": {
+    "robot/right_ankle_pitch_joint": 0.829,
+    "robot/left_ankle_pitch_joint": 0.813,
+    "robot/left_shoulder_roll_joint": 0.409
+   },
+   "steps_any_force_gt95pct_mean": 0.0,
+   "peak_joint_vel_max": 6.478302478790283
+  },
+  "victory_dance_macarena_R_001__A321_M": {
+   "frames": 887,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.9730929136276245,
+   "norm_return_min": 0.972917914390564,
+   "drift_max_m_mean": 0.030195623636245728,
+   "drift_max_m_max": 0.03311898931860924,
+   "drift_end_m_mean": 0.00010049101547338068,
+   "peak_force_ratio_max": 0.9430605173110962,
+   "peak_force_top3": {
+    "robot/left_wrist_yaw_joint": 0.943,
+    "robot/left_ankle_pitch_joint": 0.671,
+    "robot/right_ankle_pitch_joint": 0.606
+   },
+   "steps_any_force_gt95pct_mean": 0.0,
+   "peak_joint_vel_max": 12.042817115783691
+  }
+ }
+}

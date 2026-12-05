@@ -1,0 +1,826 @@
+{
+ "summary": {
+  "run": "<wandb-entity>/supermimic/p97n5bvh",
+  "checkpoint": "/work/hdd/bjdf/jgao15/supermimic_official/logs/SuperMimic-GenCoord-G1/2026-11-16_11-41-46",
+  "motion_file": "/work/hdd/bjdf/jgao15/supermimic_official/data/lafan1_npz/*.npz",
+  "clips": 40,
+  "failed": 1,
+  "mean_norm_return": 0.8695296530087557,
+  "pooled_norm_return": 0.8692834162706692,
+  "mean_norm_return_survived": 0.8697401961795717,
+  "mean_track_return": 0.8815304149856665,
+  "terms_per_step": {
+   "motion_global_root_pos": 0.1039589980548462,
+   "motion_global_root_ori": 0.49135399636829435,
+   "motion_body_pos": 0.9857224543819977,
+   "motion_body_ori": 0.9330038874964632,
+   "motion_body_lin_vel": 0.9556807815084442,
+   "motion_body_ang_vel": 0.9372779817038231,
+   "action_rate_l2": -0.05718312710572604,
+   "joint_limit": -0.002067405871779398
+  },
+  "eval_seconds": 445.0952649116516
+ },
+ "clips": [
+  {
+   "name": "dance1_subject1",
+   "frames": 6574,
+   "full_steps": 6573,
+   "steps": 6574,
+   "failed": false,
+   "norm_return": 0.8611384545144435,
+   "norm_return_survived": 0.8610074629637111,
+   "track_return": 0.8770468738114254,
+   "terms": {
+    "motion_global_root_pos": 0.10924752011718379,
+    "motion_global_root_ori": 0.4900985987018879,
+    "motion_body_pos": 0.9877432651130995,
+    "motion_body_ori": 0.9335436355316933,
+    "motion_body_lin_vel": 0.9439123122932195,
+    "motion_body_ang_vel": 0.9200222339171714,
+    "action_rate_l2": -0.07752605510185945,
+    "joint_limit": -0.0020092617859766406
+   }
+  },
+  {
+   "name": "dance1_subject2",
+   "frames": 6574,
+   "full_steps": 6573,
+   "steps": 6574,
+   "failed": false,
+   "norm_return": 0.8213664312694925,
+   "norm_return_survived": 0.821241489615816,
+   "track_return": 0.8489153589376045,
+   "terms": {
+    "motion_global_root_pos": 0.08090881362743278,
+    "motion_global_root_ori": 0.4861519189456839,
+    "motion_body_pos": 0.9884116204995531,
+    "motion_body_ori": 0.9063063256821083,
+    "motion_body_lin_vel": 0.935005394564525,
+    "motion_body_ang_vel": 0.8471469513580071,
+    "action_rate_l2": -0.13515728021197526,
+    "joint_limit": -0.0025651494456454546
+   }
+  },
+  {
+   "name": "dance1_subject3",
+   "frames": 6574,
+   "full_steps": 6573,
+   "steps": 6574,
+   "failed": false,
+   "norm_return": 0.9033118624783678,
+   "norm_return_survived": 0.9031744557454079,
+   "track_return": 0.9129695872021432,
+   "terms": {
+    "motion_global_root_pos": 0.22005664928727575,
+    "motion_global_root_ori": 0.4938921741268575,
+    "motion_body_pos": 0.9915860474635521,
+    "motion_body_ori": 0.9377547734988507,
+    "motion_body_lin_vel": 0.9693509001190771,
+    "motion_body_ang_vel": 0.951513099496329,
+    "action_rate_l2": -0.04761719145164107,
+    "joint_limit": -0.0006514498558782828
+   }
+  },
+  {
+   "name": "dance2_subject1",
+   "frames": 11284,
+   "full_steps": 11283,
+   "steps": 11284,
+   "failed": false,
+   "norm_return": 0.8330674574200402,
+   "norm_return_survived": 0.8329936301019418,
+   "track_return": 0.8533942795577417,
+   "terms": {
+    "motion_global_root_pos": 0.062241633704941735,
+    "motion_global_root_ori": 0.48798135475502163,
+    "motion_body_pos": 0.9861861928394186,
+    "motion_body_ori": 0.9150986804982442,
+    "motion_body_lin_vel": 0.9288624895671208,
+    "motion_body_ang_vel": 0.8862228014924686,
+    "action_rate_l2": -0.09874880039197509,
+    "joint_limit": -0.002878188600949217
+   }
+  },
+  {
+   "name": "dance2_subject2",
+   "frames": 11284,
+   "full_steps": 11283,
+   "steps": 11284,
+   "failed": false,
+   "norm_return": 0.8332580333798636,
+   "norm_return_survived": 0.8331841891727224,
+   "track_return": 0.8527889047163044,
+   "terms": {
+    "motion_global_root_pos": 0.04359294826449422,
+    "motion_global_root_ori": 0.4893734285232236,
+    "motion_body_pos": 0.9883804213109063,
+    "motion_body_ori": 0.9113191417327632,
+    "motion_body_lin_vel": 0.9445896304190392,
+    "motion_body_ang_vel": 0.8863109005803295,
+    "action_rate_l2": -0.09515396207412563,
+    "joint_limit": -0.002487103901446943
+   }
+  },
+  {
+   "name": "dance2_subject3",
+   "frames": 11284,
+   "full_steps": 11283,
+   "steps": 11284,
+   "failed": false,
+   "norm_return": 0.88602133827578,
+   "norm_return_survived": 0.8859428181288217,
+   "track_return": 0.8960442381168019,
+   "terms": {
+    "motion_global_root_pos": 0.13497091277784087,
+    "motion_global_root_ori": 0.49463249782601465,
+    "motion_body_pos": 0.9916963411619881,
+    "motion_body_ori": 0.9408866966163718,
+    "motion_body_lin_vel": 0.9695577773588087,
+    "motion_body_ang_vel": 0.9480799229083353,
+    "action_rate_l2": -0.04959886101956318,
+    "joint_limit": -0.0005208567915255193
+   }
+  },
+  {
+   "name": "dance2_subject4",
+   "frames": 11284,
+   "full_steps": 11283,
+   "steps": 11284,
+   "failed": false,
+   "norm_return": 0.8451161532075357,
+   "norm_return_survived": 0.8450412581212889,
+   "track_return": 0.8649187967898332,
+   "terms": {
+    "motion_global_root_pos": 0.10120128325983295,
+    "motion_global_root_ori": 0.4899958015882728,
+    "motion_body_pos": 0.9882403958228326,
+    "motion_body_ori": 0.9179490882849195,
+    "motion_body_lin_vel": 0.9388111280828704,
+    "motion_body_ang_vel": 0.8880130452748014,
+    "action_rate_l2": -0.09738691560514681,
+    "joint_limit": -0.0016001043580432853
+   }
+  },
+  {
+   "name": "dance2_subject5",
+   "frames": 11284,
+   "full_steps": 11283,
+   "steps": 11284,
+   "failed": false,
+   "norm_return": 0.8639520146286171,
+   "norm_return_survived": 0.8638754502884338,
+   "track_return": 0.875264480267604,
+   "terms": {
+    "motion_global_root_pos": 0.04986992798473597,
+    "motion_global_root_ori": 0.4933458995582448,
+    "motion_body_pos": 0.9901725582432469,
+    "motion_body_ori": 0.9475521397311736,
+    "motion_body_lin_vel": 0.9561584672789251,
+    "motion_body_ang_vel": 0.9388355361954703,
+    "action_rate_l2": -0.05546616814906442,
+    "joint_limit": -0.0010987636109946763
+   }
+  },
+  {
+   "name": "fallAndGetUp1_subject1",
+   "frames": 8411,
+   "full_steps": 8410,
+   "steps": 8411,
+   "failed": false,
+   "norm_return": 0.8809119915140087,
+   "norm_return_survived": 0.8808072581896103,
+   "track_return": 0.8931736713640755,
+   "terms": {
+    "motion_global_root_pos": 0.2068794775683791,
+    "motion_global_root_ori": 0.4859864449560564,
+    "motion_body_pos": 0.983247268272203,
+    "motion_body_ori": 0.9126892924351296,
+    "motion_body_lin_vel": 0.9487526267394911,
+    "motion_body_ang_vel": 0.9277819963545227,
+    "action_rate_l2": -0.056797859147447935,
+    "joint_limit": -0.004488721555456539
+   }
+  },
+  {
+   "name": "fallAndGetUp1_subject4",
+   "frames": 8411,
+   "full_steps": 8410,
+   "steps": 8411,
+   "failed": false,
+   "norm_return": 0.8586689226692553,
+   "norm_return_survived": 0.8585668338661797,
+   "track_return": 0.8711477454295482,
+   "terms": {
+    "motion_global_root_pos": 0.12420119803862571,
+    "motion_global_root_ori": 0.48537063281157117,
+    "motion_body_pos": 0.9799956821853915,
+    "motion_body_ori": 0.8839739784872952,
+    "motion_body_lin_vel": 0.9535740847933973,
+    "motion_body_ang_vel": 0.9281051866138836,
+    "action_rate_l2": -0.05533582120230274,
+    "joint_limit": -0.007029446959141219
+   }
+  },
+  {
+   "name": "fallAndGetUp1_subject5",
+   "frames": 8411,
+   "full_steps": 8410,
+   "steps": 8411,
+   "failed": false,
+   "norm_return": 0.8557414849788199,
+   "norm_return_survived": 0.8556397442244531,
+   "track_return": 0.8698486618423008,
+   "terms": {
+    "motion_global_root_pos": 0.1158486845773659,
+    "motion_global_root_ori": 0.48739948392892307,
+    "motion_body_pos": 0.9827283315689183,
+    "motion_body_ori": 0.9029444212749673,
+    "motion_body_lin_vel": 0.9427158717181648,
+    "motion_body_ang_vel": 0.9170895055930292,
+    "action_rate_l2": -0.0644078933304009,
+    "joint_limit": -0.0061173605417159296
+   }
+  },
+  {
+   "name": "fallAndGetUp2_subject2",
+   "frames": 8196,
+   "full_steps": 8195,
+   "steps": 8196,
+   "failed": false,
+   "norm_return": 0.8858968794091291,
+   "norm_return_survived": 0.8857887904780152,
+   "track_return": 0.8970872787093883,
+   "terms": {
+    "motion_global_root_pos": 0.22514144521390247,
+    "motion_global_root_ori": 0.48814822895576926,
+    "motion_body_pos": 0.9817935130024841,
+    "motion_body_ori": 0.9022099730909132,
+    "motion_body_lin_vel": 0.9542770534681076,
+    "motion_body_ang_vel": 0.9333190247743754,
+    "action_rate_l2": -0.05330949250868671,
+    "joint_limit": -0.0026461333327318995
+   }
+  },
+  {
+   "name": "fallAndGetUp2_subject3",
+   "frames": 8196,
+   "full_steps": 8195,
+   "steps": 8196,
+   "failed": false,
+   "norm_return": 0.8816927152846629,
+   "norm_return_survived": 0.8815851393067121,
+   "track_return": 0.8893892522117145,
+   "terms": {
+    "motion_global_root_pos": 0.23721955123908817,
+    "motion_global_root_ori": 0.4843272017874096,
+    "motion_body_pos": 0.9671397881719646,
+    "motion_body_ori": 0.8565586214824209,
+    "motion_body_lin_vel": 0.9592510538022073,
+    "motion_body_ang_vel": 0.9419074926567171,
+    "action_rate_l2": -0.034237300668942636,
+    "joint_limit": -0.004242366046193403
+   }
+  },
+  {
+   "name": "fallAndGetUp3_subject1",
+   "frames": 5109,
+   "full_steps": 5108,
+   "steps": 5109,
+   "failed": false,
+   "norm_return": 0.8702132808293975,
+   "norm_return_survived": 0.8700429513557569,
+   "track_return": 0.8806111239416112,
+   "terms": {
+    "motion_global_root_pos": 0.10095770099107523,
+    "motion_global_root_ori": 0.49195718009263295,
+    "motion_body_pos": 0.9870445175305298,
+    "motion_body_ori": 0.9268395749993883,
+    "motion_body_lin_vel": 0.9563434844988623,
+    "motion_body_ang_vel": 0.9390514595537975,
+    "action_rate_l2": -0.04871725966072194,
+    "joint_limit": -0.003251857453303506
+   }
+  },
+  {
+   "name": "fight1_subject2",
+   "frames": 12244,
+   "full_steps": 12243,
+   "steps": 12244,
+   "failed": false,
+   "norm_return": 0.837991507742945,
+   "norm_return_survived": 0.8379230667508064,
+   "track_return": 0.8532859417754023,
+   "terms": {
+    "motion_global_root_pos": 0.020890366754591057,
+    "motion_global_root_ori": 0.48947538359030446,
+    "motion_body_pos": 0.9869379531476513,
+    "motion_body_ori": 0.9219726368088771,
+    "motion_body_lin_vel": 0.9322157407733827,
+    "motion_body_ang_vel": 0.9145891226338857,
+    "action_rate_l2": -0.07457494813606888,
+    "joint_limit": -0.0018961184829405342
+   }
+  },
+  {
+   "name": "fight1_subject3",
+   "frames": 12244,
+   "full_steps": 12243,
+   "steps": 12244,
+   "failed": false,
+   "norm_return": 0.8427798984623867,
+   "norm_return_survived": 0.8427110663896602,
+   "track_return": 0.8555775892984767,
+   "terms": {
+    "motion_global_root_pos": 0.018566576182861727,
+    "motion_global_root_ori": 0.4933598071911178,
+    "motion_body_pos": 0.9866918858575182,
+    "motion_body_ori": 0.9176593245886696,
+    "motion_body_lin_vel": 0.9403458065318344,
+    "motion_body_ang_vel": 0.9209149649469575,
+    "action_rate_l2": -0.06258861958610587,
+    "joint_limit": -0.0013941075629714424
+   }
+  },
+  {
+   "name": "fight1_subject5",
+   "frames": 12244,
+   "full_steps": 12243,
+   "steps": 12244,
+   "failed": false,
+   "norm_return": 0.8591653178410623,
+   "norm_return_survived": 0.8590951475276155,
+   "track_return": 0.8694878020220739,
+   "terms": {
+    "motion_global_root_pos": 0.021006520843630482,
+    "motion_global_root_ori": 0.4931435246983216,
+    "motion_body_pos": 0.9911097564248624,
+    "motion_body_ori": 0.945697910292637,
+    "motion_body_lin_vel": 0.9516225925110321,
+    "motion_body_ang_vel": 0.9445034651458749,
+    "action_rate_l2": -0.05026667073675714,
+    "joint_limit": -0.0013515106148285167
+   }
+  },
+  {
+   "name": "fightAndSports1_subject1",
+   "frames": 12257,
+   "full_steps": 12256,
+   "steps": 12257,
+   "failed": false,
+   "norm_return": 0.8403663535653455,
+   "norm_return_survived": 0.8402977914087358,
+   "track_return": 0.8550039346162083,
+   "terms": {
+    "motion_global_root_pos": 0.03241780551755721,
+    "motion_global_root_ori": 0.4894066121475706,
+    "motion_body_pos": 0.9836684123740516,
+    "motion_body_ori": 0.9164568513663429,
+    "motion_body_lin_vel": 0.933437529479328,
+    "motion_body_ang_vel": 0.9192837172604175,
+    "action_rate_l2": -0.07043835233103406,
+    "joint_limit": -0.0027351563406912607
+   }
+  },
+  {
+   "name": "fightAndSports1_subject4",
+   "frames": 12257,
+   "full_steps": 12256,
+   "steps": 12257,
+   "failed": false,
+   "norm_return": 0.8561907735879364,
+   "norm_return_survived": 0.856120920379681,
+   "track_return": 0.8677479118964689,
+   "terms": {
+    "motion_global_root_pos": 0.058087620249266836,
+    "motion_global_root_ori": 0.4905094415316566,
+    "motion_body_pos": 0.9873513987901366,
+    "motion_body_ori": 0.9198912304416608,
+    "motion_body_lin_vel": 0.9500799049140286,
+    "motion_body_ang_vel": 0.9324660685961658,
+    "action_rate_l2": -0.055596045921781946,
+    "joint_limit": -0.0021755457060599857
+   }
+  },
+  {
+   "name": "jumps1_subject1",
+   "frames": 12222,
+   "full_steps": 12221,
+   "steps": 12222,
+   "failed": false,
+   "norm_return": 0.8537975823505645,
+   "norm_return_survived": 0.8537277249146007,
+   "track_return": 0.8677420254454422,
+   "terms": {
+    "motion_global_root_pos": 0.05934100321946217,
+    "motion_global_root_ori": 0.4923475449964236,
+    "motion_body_pos": 0.9874108847766514,
+    "motion_body_ori": 0.9454405379946894,
+    "motion_body_lin_vel": 0.9291114988156922,
+    "motion_body_ang_vel": 0.9247034666210905,
+    "action_rate_l2": -0.06769755686037553,
+    "joint_limit": -0.0020195018775021065
+   }
+  },
+  {
+   "name": "jumps1_subject2",
+   "frames": 12222,
+   "full_steps": 12221,
+   "steps": 12047,
+   "failed": true,
+   "norm_return": 0.8095450713839139,
+   "norm_return_survived": 0.8212376788729818,
+   "track_return": 0.8232675185132149,
+   "terms": {
+    "motion_global_root_pos": 0.05958741499079978,
+    "motion_global_root_ori": 0.4625534015819226,
+    "motion_body_pos": 0.9491084591129404,
+    "motion_body_ori": 0.8657488217737364,
+    "motion_body_lin_vel": 0.9271084188653036,
+    "motion_body_ang_vel": 0.91168490783737,
+    "action_rate_l2": -0.05662690418592041,
+    "joint_limit": -0.012967596808498684
+   }
+  },
+  {
+   "name": "jumps1_subject5",
+   "frames": 12222,
+   "full_steps": 12221,
+   "steps": 12222,
+   "failed": false,
+   "norm_return": 0.8595977451083175,
+   "norm_return_survived": 0.8595274131049542,
+   "track_return": 0.8717138803724122,
+   "terms": {
+    "motion_global_root_pos": 0.04891175292084834,
+    "motion_global_root_ori": 0.4900946513347473,
+    "motion_body_pos": 0.9890235947072261,
+    "motion_body_ori": 0.9433316864528042,
+    "motion_body_lin_vel": 0.9460028484670957,
+    "motion_body_ang_vel": 0.9408478572235581,
+    "action_rate_l2": -0.05778733027037925,
+    "joint_limit": -0.0027897304880738043
+   }
+  },
+  {
+   "name": "run1_subject2",
+   "frames": 11891,
+   "full_steps": 11890,
+   "steps": 11891,
+   "failed": false,
+   "norm_return": 0.8543304366359599,
+   "norm_return_survived": 0.8542585898243681,
+   "track_return": 0.8701927499474348,
+   "terms": {
+    "motion_global_root_pos": 0.0459505926017835,
+    "motion_global_root_ori": 0.49426176882644307,
+    "motion_body_pos": 0.9867727099851648,
+    "motion_body_ori": 0.9481932916208949,
+    "motion_body_lin_vel": 0.9492615736740891,
+    "motion_body_ang_vel": 0.9261576805150034,
+    "action_rate_l2": -0.07835921041398662,
+    "joint_limit": -0.0009429572849836694
+   }
+  },
+  {
+   "name": "run1_subject5",
+   "frames": 11891,
+   "full_steps": 11890,
+   "steps": 11891,
+   "failed": false,
+   "norm_return": 0.8412735845182401,
+   "norm_return_survived": 0.8412028357515662,
+   "track_return": 0.8594211998659588,
+   "terms": {
+    "motion_global_root_pos": 0.026567386684621434,
+    "motion_global_root_ori": 0.4914757020639296,
+    "motion_body_pos": 0.9855899003965382,
+    "motion_body_ori": 0.9478402131741247,
+    "motion_body_lin_vel": 0.932510846918921,
+    "motion_body_ang_vel": 0.9127605894738537,
+    "action_rate_l2": -0.08856453613661083,
+    "joint_limit": -0.002170796049883323
+   }
+  },
+  {
+   "name": "run2_subject1",
+   "frames": 12241,
+   "full_steps": 12240,
+   "steps": 12241,
+   "failed": false,
+   "norm_return": 0.8511501137727226,
+   "norm_return_survived": 0.851080581045513,
+   "track_return": 0.8694736256318933,
+   "terms": {
+    "motion_global_root_pos": 0.07026959221285743,
+    "motion_global_root_ori": 0.4937581343643416,
+    "motion_body_pos": 0.9844125928895145,
+    "motion_body_ori": 0.944567408381349,
+    "motion_body_lin_vel": 0.9413393910497381,
+    "motion_body_ang_vel": 0.912665744280077,
+    "action_rate_l2": -0.09045464941298549,
+    "joint_limit": -0.0011688778334393941
+   }
+  },
+  {
+   "name": "run2_subject4",
+   "frames": 12241,
+   "full_steps": 12240,
+   "steps": 12241,
+   "failed": false,
+   "norm_return": 0.8377942851945466,
+   "norm_return_survived": 0.8377258435406625,
+   "track_return": 0.858233682470384,
+   "terms": {
+    "motion_global_root_pos": 0.03033237279644687,
+    "motion_global_root_ori": 0.49378209892767194,
+    "motion_body_pos": 0.9812606762908719,
+    "motion_body_ori": 0.9435312916042271,
+    "motion_body_lin_vel": 0.9370242114862131,
+    "motion_body_ang_vel": 0.904887015304771,
+    "action_rate_l2": -0.10142245719990069,
+    "joint_limit": -0.0007710703914534197
+   }
+  },
+  {
+   "name": "sprint1_subject2",
+   "frames": 13656,
+   "full_steps": 13655,
+   "steps": 13656,
+   "failed": false,
+   "norm_return": 0.8578918300588154,
+   "norm_return_survived": 0.8578290084543881,
+   "track_return": 0.8723333156925119,
+   "terms": {
+    "motion_global_root_pos": 0.03770184433104074,
+    "motion_global_root_ori": 0.4944339298545511,
+    "motion_body_pos": 0.9857882794121516,
+    "motion_body_ori": 0.9502271217565196,
+    "motion_body_lin_vel": 0.9568631753770663,
+    "motion_body_ang_vel": 0.936332640064063,
+    "action_rate_l2": -0.07147965685414792,
+    "joint_limit": -0.0007288684870984446
+   }
+  },
+  {
+   "name": "sprint1_subject4",
+   "frames": 13656,
+   "full_steps": 13655,
+   "steps": 13656,
+   "failed": false,
+   "norm_return": 0.8429216561584585,
+   "norm_return_survived": 0.8428599307882065,
+   "track_return": 0.8612111949606371,
+   "terms": {
+    "motion_global_root_pos": 0.04280034603259685,
+    "motion_global_root_ori": 0.4923356228846867,
+    "motion_body_pos": 0.9806481592125827,
+    "motion_body_ori": 0.917295915171216,
+    "motion_body_lin_vel": 0.9495680976067639,
+    "motion_body_ang_vel": 0.9230924895721776,
+    "action_rate_l2": -0.09060771966720786,
+    "joint_limit": -0.0008294063685194539
+   }
+  },
+  {
+   "name": "walk1_subject1",
+   "frames": 13066,
+   "full_steps": 13065,
+   "steps": 13066,
+   "failed": false,
+   "norm_return": 0.9026787075739093,
+   "norm_return_survived": 0.9026096214949582,
+   "track_return": 0.9064312601655186,
+   "terms": {
+    "motion_global_root_pos": 0.12259232985121211,
+    "motion_global_root_ori": 0.49540818823290766,
+    "motion_body_pos": 0.9917000689259098,
+    "motion_body_ori": 0.9582339102433977,
+    "motion_body_lin_vel": 0.9827797616876578,
+    "motion_body_ang_vel": 0.9810950587103455,
+    "action_rate_l2": -0.01827189189888116,
+    "joint_limit": -0.00048677027727293777
+   }
+  },
+  {
+   "name": "walk1_subject2",
+   "frames": 13066,
+   "full_steps": 13065,
+   "steps": 13066,
+   "failed": false,
+   "norm_return": 0.9007743546390643,
+   "norm_return_survived": 0.9007054143088454,
+   "track_return": 0.9072670190214791,
+   "terms": {
+    "motion_global_root_pos": 0.14439351741522757,
+    "motion_global_root_ori": 0.49611005048811685,
+    "motion_body_pos": 0.9928090346456213,
+    "motion_body_ori": 0.957877198386736,
+    "motion_body_lin_vel": 0.9765974179391526,
+    "motion_body_ang_vel": 0.968200996570596,
+    "action_rate_l2": -0.03206553620473178,
+    "joint_limit": -0.00040115123979898973
+   }
+  },
+  {
+   "name": "walk1_subject5",
+   "frames": 13066,
+   "full_steps": 13065,
+   "steps": 13066,
+   "failed": false,
+   "norm_return": 0.8907834624952162,
+   "norm_return_survived": 0.8907152868131026,
+   "track_return": 0.8976470561854191,
+   "terms": {
+    "motion_global_root_pos": 0.10838857493392544,
+    "motion_global_root_ori": 0.49437279542846774,
+    "motion_body_pos": 0.9916285980939318,
+    "motion_body_ori": 0.9584857515001961,
+    "motion_body_lin_vel": 0.9688552699956888,
+    "motion_body_ang_vel": 0.9661610415166869,
+    "action_rate_l2": -0.03309972834006835,
+    "joint_limit": -0.0012277100465025086
+   }
+  },
+  {
+   "name": "walk2_subject1",
+   "frames": 11909,
+   "full_steps": 11908,
+   "steps": 11909,
+   "failed": false,
+   "norm_return": 0.885468298130721,
+   "norm_return_survived": 0.8853939452632987,
+   "track_return": 0.8945150122291737,
+   "terms": {
+    "motion_global_root_pos": 0.11412513797614905,
+    "motion_global_root_ori": 0.49453451547567423,
+    "motion_body_pos": 0.9907708298960803,
+    "motion_body_ori": 0.9469788484303494,
+    "motion_body_lin_vel": 0.9714025846105426,
+    "motion_body_ang_vel": 0.9543872858557275,
+    "action_rate_l2": -0.043779384860644886,
+    "joint_limit": -0.0014566324882097313
+   }
+  },
+  {
+   "name": "walk2_subject3",
+   "frames": 11909,
+   "full_steps": 11908,
+   "steps": 11909,
+   "failed": false,
+   "norm_return": 0.9037502443866519,
+   "norm_return_survived": 0.9036743563822528,
+   "track_return": 0.9093848738768056,
+   "terms": {
+    "motion_global_root_pos": 0.16269741495587142,
+    "motion_global_root_ori": 0.49536135887577143,
+    "motion_body_pos": 0.9908372643752886,
+    "motion_body_ori": 0.9485308654923535,
+    "motion_body_lin_vel": 0.9784707775623674,
+    "motion_body_ang_vel": 0.9706450265424259,
+    "action_rate_l2": -0.02722837871103385,
+    "joint_limit": -0.0009503765163858869
+   }
+  },
+  {
+   "name": "walk2_subject4",
+   "frames": 11909,
+   "full_steps": 11908,
+   "steps": 11909,
+   "failed": false,
+   "norm_return": 0.8972172069197178,
+   "norm_return_survived": 0.8971418674951717,
+   "track_return": 0.9027805911401474,
+   "terms": {
+    "motion_global_root_pos": 0.11782560093055114,
+    "motion_global_root_ori": 0.4965165948895826,
+    "motion_body_pos": 0.9921639039080212,
+    "motion_body_ori": 0.956893473730969,
+    "motion_body_lin_vel": 0.9797167603840844,
+    "motion_body_ang_vel": 0.9704077330892078,
+    "action_rate_l2": -0.02723604838587253,
+    "joint_limit": -0.0005854553495249026
+   }
+  },
+  {
+   "name": "walk3_subject1",
+   "frames": 12331,
+   "full_steps": 12330,
+   "steps": 12331,
+   "failed": false,
+   "norm_return": 0.8838852931113139,
+   "norm_return_survived": 0.8838136131751276,
+   "track_return": 0.8893597456660584,
+   "terms": {
+    "motion_global_root_pos": 0.057273548736584634,
+    "motion_global_root_ori": 0.49423478871847376,
+    "motion_body_pos": 0.9902770961445619,
+    "motion_body_ori": 0.9511229147171318,
+    "motion_body_lin_vel": 0.9804148771072398,
+    "motion_body_ang_vel": 0.9731151347863743,
+    "action_rate_l2": -0.02585344869099958,
+    "joint_limit": -0.0015149224259810633
+   }
+  },
+  {
+   "name": "walk3_subject2",
+   "frames": 12331,
+   "full_steps": 12330,
+   "steps": 12331,
+   "failed": false,
+   "norm_return": 0.9551637623238545,
+   "norm_return_survived": 0.9550863019587319,
+   "track_return": 0.9607771156478102,
+   "terms": {
+    "motion_global_root_pos": 0.3966537746583813,
+    "motion_global_root_ori": 0.49683460498240906,
+    "motion_body_pos": 0.9933054045975019,
+    "motion_body_ori": 0.9625134875271483,
+    "motion_body_lin_vel": 0.9810306238785884,
+    "motion_body_ang_vel": 0.9731583212058277,
+    "action_rate_l2": -0.027464944441797437,
+    "joint_limit": -0.0005954204805575382
+   }
+  },
+  {
+   "name": "walk3_subject3",
+   "frames": 12331,
+   "full_steps": 12330,
+   "steps": 12331,
+   "failed": false,
+   "norm_return": 0.8660759968382502,
+   "norm_return_survived": 0.8660057611722994,
+   "track_return": 0.8706282393679035,
+   "terms": {
+    "motion_global_root_pos": 0.05619214037582054,
+    "motion_global_root_ori": 0.4885248387297829,
+    "motion_body_pos": 0.9552325541912595,
+    "motion_body_ori": 0.9085230386109259,
+    "motion_body_lin_vel": 0.9725439974826846,
+    "motion_body_ang_vel": 0.971771529793749,
+    "action_rate_l2": -0.021959426155365662,
+    "joint_limit": -0.0007812195079052654
+   }
+  },
+  {
+   "name": "walk3_subject4",
+   "frames": 12331,
+   "full_steps": 12330,
+   "steps": 12331,
+   "failed": false,
+   "norm_return": 0.9436992512228812,
+   "norm_return_survived": 0.9436227205886079,
+   "track_return": 0.9486744332294201,
+   "terms": {
+    "motion_global_root_pos": 0.3513900451189932,
+    "motion_global_root_ori": 0.4898397043358234,
+    "motion_body_pos": 0.990873538957645,
+    "motion_body_ori": 0.953446690565033,
+    "motion_body_lin_vel": 0.9843441606892372,
+    "motion_body_ang_vel": 0.9730932940900031,
+    "action_rate_l2": -0.024369835863244108,
+    "joint_limit": -0.0005042592644952488
+   }
+  },
+  {
+   "name": "walk3_subject5",
+   "frames": 12331,
+   "full_steps": 12330,
+   "steps": 12331,
+   "failed": false,
+   "norm_return": 0.8891459988658252,
+   "norm_return_survived": 0.8890738923052164,
+   "track_return": 0.8950598253434205,
+   "terms": {
+    "motion_global_root_pos": 0.08529592397564684,
+    "motion_global_root_ori": 0.4956634672451228,
+    "motion_body_pos": 0.9927463941393896,
+    "motion_body_ori": 0.9558609227814744,
+    "motion_body_lin_vel": 0.9736735265278756,
+    "motion_body_ang_vel": 0.9716959226238747,
+    "action_rate_l2": -0.026542175020114724,
+    "joint_limit": -0.0030295751301894834
+   }
+  },
+  {
+   "name": "walk4_subject1",
+   "frames": 8196,
+   "full_steps": 8195,
+   "steps": 8196,
+   "failed": false,
+   "norm_return": 0.9373903676021964,
+   "norm_return_survived": 0.9372759959126403,
+   "track_return": 0.9413988021468883,
+   "terms": {
+    "motion_global_root_pos": 0.28012921718226924,
+    "motion_global_root_ori": 0.4983745591706797,
+    "motion_body_pos": 0.9945615784257373,
+    "motion_body_ori": 0.9601939300492428,
+    "motion_body_lin_vel": 0.9891846983999435,
+    "motion_body_ang_vel": 0.9839756538834206,
+    "action_rate_l2": -0.01974729662002035,
+    "joint_limit": -0.00029699574645086866
+   }
+  }
+ ]
+}

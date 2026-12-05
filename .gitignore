@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.bin/
+# large or regenerable artifacts stay on Delta, never in git
+*.pt
+*.onnx
+*.npz
+*.npy
+*.mp4
+*.gif
+*.out
+*.log
+wandb/
+logs/
+deploy/set3/clips/
+deploy/set3/results/
+deploy/set3/export/
+deploy/select/features.csv
+deploy/select/big_moves.csv
+
+# public policy-only ONNX of the robot motion list (no motion data inside, see deploy/set3/publish_motion_list.py)
+!deploy/motion_list/policy.onnx
+# BONES-SEED motion data must never be committed (license section 6)
+deploy/motion_list/**/reference.npz

@@ -1,0 +1,2 @@
+dancecards1_CD_normal_002__A008
+neutral_dancecard_idle_turn_001__A537

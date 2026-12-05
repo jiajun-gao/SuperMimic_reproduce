@@ -1,0 +1,8 @@
+[submodule "upstream/supermimic"]
+	path = upstream/supermimic
+	url = https://github.com/HybridRobotics/supermimic.git
+	ignore = dirty
+[submodule "upstream/mjlab_research"]
+	path = upstream/mjlab_research
+	url = https://github.com/HybridRobotics/mjlab_research.git
+	ignore = dirty

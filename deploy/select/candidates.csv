@@ -1,0 +1,55 @@
+group,family,clip,tier,dur_s,norm_return,n_variants,footprint_m,path_m,root_vmax,root_vzmax,pelvis_zmin,tilt_max_deg,end_speed,qd_max,qd_max_joint,category,already_deployed
+Upper body,Wave hello,casual_greeting_R_001__A430,1,6.5,0.9952,10,0.1x0.0,0.16,0.08,0.02,0.779,8.4,0.01,4.6,right_wrist_roll,Communication,False
+Upper body,Salute,salute_003__A043_M,1,8.54,0.9975,436,0.0x0.0,0.06,0.05,0.01,0.784,3.2,0.01,8.0,left_elbow,Gestures,False
+Upper body,Clap (enthusiastic),clap_enthusiastic_004__A261_M,1,14.56,0.9893,434,0.0x0.0,0.16,0.06,0.01,0.779,4.2,0.01,8.8,right_wrist_yaw,Communication,False
+Upper body,"Shrug ""don't know""",don_t_know_002__A041_M,1,8.42,0.9987,914,0.0x0.0,0.05,0.05,0.01,0.783,2.4,0.0,1.1,left_shoulder_yaw,Communication,False
+Upper body,Thinking / chin stroke,thinking_R_001__A407_M,1,16.76,0.9962,428,0.0x0.0,0.19,0.05,0.01,0.78,2.8,0.02,8.3,right_wrist_roll,Gestures,False
+Upper body,Point forward / up,point_upwards_R_001__A430,1,8.46,0.9925,20,0.2x0.3,0.77,0.49,0.08,0.775,8.2,0.01,8.4,right_wrist_roll,Looking and Pointing,False
+Upper body,Flex biceps,show_bicep_002__A058_M,1,9.12,0.9969,204,0.0x0.0,0.08,0.04,0.01,0.784,2.9,0.01,12.3,left_shoulder_pitch,Gestures,False
+Upper body,Hands up (surrender),surrender_loop_R_001__A470_M,1,9.3,0.9934,8,0.0x0.1,0.12,0.08,0.01,0.776,5.2,0.07,1.3,right_shoulder_pitch,Gestures,False
+Upper body,"""Calm down"" / stop gesture",calm_down_R_001__A428,1,9.92,0.9977,26,0.0x0.0,0.12,0.11,0.02,0.778,4.5,0.0,3.0,right_elbow,Gestures,False
+Upper body,Cheering / triumph,crowd_cheer_003__A121_M,1,9.04,0.9934,786,0.1x0.1,0.67,0.3,0.18,0.748,13.8,0.03,8.7,left_wrist_roll,Communication,False
+Upper body,Check wristwatch,checking_time_R_001__A260,1,7.72,0.9984,264,0.0x0.0,0.1,0.05,0.01,0.778,3.8,0.0,3.6,left_elbow,Gestures,False
+Upper body,Look through binoculars,looking_by_binoculars_002__A407,1,10.96,0.9957,228,0.0x0.0,0.15,0.06,0.01,0.779,2.7,0.01,3.5,right_elbow,Object Interaction,False
+Upper body,Catch a mosquito,mosquito_catch_both_hands_R_001__A503,1,10.12,0.9941,8,0.0x0.0,0.15,0.17,0.03,0.778,6.6,0.01,10.0,right_shoulder_pitch,Gestures,False
+Upper body,Drink from a mug (mimed),drinking_standing_mug_R_001__A288_M,1,12.0,0.9964,48,0.0x0.0,0.17,0.06,0.01,0.779,3.2,0.05,7.7,left_shoulder_pitch,Consuming,False
+Upper body,See/hear/speak no evil,no_hear_001__A406,1,7.16,0.9965,742,0.0x0.0,0.03,0.01,0.0,0.781,2.4,0.0,3.9,right_elbow,Gestures,False
+Idle / balance,"Idle, hands behind back",idle_hands_on_back_loop_102__A043,1,18.08,0.9934,388,0.0x0.0,0.09,0.02,0.01,0.781,3.7,0.01,2.6,right_wrist_roll,Basic Locomotion Neutral,False
+Idle / balance,"Idle, arms crossed",crossed_arms_idle_R_001__A456,1,9.5,0.9914,14,0.0x0.0,0.04,0.01,0.0,0.782,7.9,0.0,4.2,right_wrist_roll,Basic Locomotion Neutral,False
+Idle / balance,Stand on one leg,idle_one_foot_left_001__A041_M,1,23.16,0.9898,302,0.1x0.0,0.57,0.11,0.04,0.773,18.1,0.04,1.6,left_knee,Basic Locomotion Neutral,False
+Idle / balance,Look around,looking_around_horizontally_001__A259,1,19.04,0.9978,467,0.1x0.0,0.2,0.04,0.01,0.778,5.2,0.0,0.6,left_hip_yaw,Object Interaction,False
+Whole body,Forward-bend stretch,body_stretch_2_002__A044,2,6.96,0.9978,1217,0.1x0.2,0.36,0.16,0.06,0.745,44.6,0.02,1.5,left_shoulder_pitch,Sports,False
+Whole body,Warm-up (hips / chest),warm_up_hips_001__A360,1,17.94,0.9919,70,0.2x0.2,3.79,0.43,0.05,0.76,18.4,0.02,3.7,left_shoulder_pitch,Sports,False
+Whole body,Bow,polite_bow_R_001__A429_M,1,7.86,0.9949,48,0.0x0.1,0.23,0.11,0.02,0.773,25.9,0.02,6.5,left_wrist_roll,Gestures,False
+Whole body,Touch toes (body check),body_check_001__A439_M,1,11.74,0.9925,744,0.0x0.0,0.09,0.03,0.01,0.782,5.8,0.0,6.3,left_wrist_roll,Baseline,False
+Whole body,Reach down to floor,reaching_down_002__A034_M,2,7.22,0.9941,520,0.1x0.1,0.35,0.13,0.17,0.617,44.8,0.05,3.9,left_shoulder_pitch,Other,False
+Whole body,Reach up high,reaching_up_R_002__A270_M,1,11.68,0.9926,378,0.0x0.1,0.32,0.12,0.16,0.775,4.9,0.01,5.1,left_elbow,Other,False
+Whole body,Squat,squat_001__A362,3,9.88,0.9918,6,0.0x0.2,1.2,0.41,0.77,0.422,21.7,0.03,5.9,right_shoulder_pitch,Sports,False
+Whole body,Forward lunge,forward_lunge_R_003__A361_M,3,8.98,0.9713,24,0.1x0.4,2.22,0.69,0.89,0.413,11.7,0.01,8.5,left_knee,Sports,False
+Whole body,Kick trash can (mimed),neutral_kick_trash_R_002__A118_M,2,8.54,0.9869,76,0.1x2.3,2.48,0.86,0.19,0.738,24.2,0.01,13.7,left_knee,Gestures,False
+Dance,Hip-hop bounce,dance_hiphop_bounce_270_R_001__A313_M,2,10.36,0.9692,114,0.2x0.1,0.93,0.36,0.9,0.631,16.4,0.01,11.1,right_elbow,Dancing,False
+Dance,Hip-hop 2-step,dance_hiphop_2_step_360_R_001__A313_M,2,9.04,0.982,96,0.1x0.4,1.79,0.83,0.28,0.736,10.1,0.05,9.2,right_knee,Dancing,False
+Dance,Floss,dance_hiphop_floss_R_001__A313_M,1,6.34,0.971,34,0.2x0.1,2.38,0.7,0.24,0.741,17.3,0.01,12.2,right_shoulder_pitch,Dancing,False
+Dance,Salsa step,dance_latino_salsa_step_sides_R_001__A325,1,10.02,0.9796,238,0.1x0.1,1.44,0.39,0.22,0.764,9.2,0.04,8.4,left_knee,Dancing,False
+Dance,Retro disco finger,dance_retro_disco_finger_horizontal_R_001__A307,1,6.46,0.9883,220,0.4x0.1,0.77,0.62,0.48,0.728,12.8,0.0,11.4,left_knee,Dancing,False
+Dance,Vogue poses,dance_vouge_vouge_pose_iv_R_001__A317,2,6.16,0.9863,206,0.1x0.5,0.58,0.39,0.58,0.573,5.2,0.01,7.6,right_shoulder_pitch,Dancing,False
+Dance,Country / cowboy sequence,dance_western_cowboy_sequence_R_003__A307_M,1,8.32,0.9667,40,0.4x0.1,0.98,0.67,0.37,0.73,23.9,0.02,15.5,right_knee,Dancing,False
+Dance,YMCA,victory_dance_ymca_R_002__A307,2,13.18,0.9718,20,0.1x0.1,0.96,0.3,0.17,0.766,6.9,0.02,25.4,right_shoulder_pitch,Dancing,False
+Dance,Robot dance,victory_dance_robot_dance_180_R_002__A309,1,11.58,0.9924,36,0.2x0.1,0.71,0.34,0.25,0.703,25.5,0.03,8.9,right_wrist_roll,Dancing,False
+Dance,Chicken dance,victory_dance_chicken_dance_180_R_001__A307_M,2,11.08,0.9579,18,0.1x0.1,0.9,0.5,0.5,0.645,18.5,0.01,17.7,right_shoulder_yaw,Dancing,False
+Dance,Moonwalk,moonwalk_R_001__A533,2,7.22,0.9648,4,0.2x1.5,1.7,0.55,0.12,0.757,11.4,0.01,5.9,right_knee,Dancing,False
+Dance,Choreographed routine (long),dancing_routine_2_003__A021,1,38.38,0.9896,1005,0.2x0.1,3.57,0.29,0.12,0.764,11.2,0.05,7.5,right_hip_yaw,Baseline,False
+Locomotion,Walk forward (start → stop),walk_forward_stop_002__A041_M,2,11.88,0.991,275,0.1x2.8,2.98,1.17,0.28,0.727,7.9,0.0,9.6,right_knee,Basic Locomotion Neutral,False
+Locomotion,Walk backward,walk_backward_stop_003__A038_M,2,13.46,0.9909,168,0.1x2.4,2.48,0.93,0.19,0.737,5.8,0.0,5.1,left_knee,Basic Locomotion Neutral,False
+Locomotion,Side-step walk,walk_sideway_090_stop_004__A026_M,2,9.54,0.9905,340,0.2x2.0,2.19,1.03,0.18,0.725,10.8,0.01,9.1,right_ankle_roll,Basic Locomotion Neutral,False
+Locomotion,Walk on an arc,walk_arc_cw_stop_001__A046_M,2,8.7,0.9857,401,2.9x1.6,3.78,1.09,0.18,0.751,16.0,0.06,9.3,right_knee,Basic Locomotion Neutral,False
+Locomotion,Turn in place,step_rotate_idle_135_001__A036,1,8.42,0.9982,732,0.1x0.1,0.24,0.2,0.05,0.772,4.2,0.0,4.0,right_hip_yaw,Basic Locomotion Neutral,False
+Locomotion,"Walk, hands behind back",walk_hands_on_back_stop_002__A042,2,8.82,0.9866,416,0.1x3.4,3.43,0.93,0.14,0.744,7.2,0.0,8.1,right_wrist_pitch,Basic Locomotion Neutral,False
+Locomotion,Walk while talking,walking_talking_270_R_004__A431_M,2,11.84,0.9893,44,0.2x3.6,3.76,0.57,0.12,0.755,6.3,0.01,14.1,right_wrist_roll,Communication,False
+Locomotion,Random-direction walk (long),walking_random_direction_R_001__A431,2,28.06,0.9853,6,4.0x1.1,6.06,0.46,0.06,0.763,7.4,0.0,7.3,left_wrist_roll,Basic Locomotion Neutral,False
+Locomotion,Jog start / stop,jog_forward_stop_002__A039,2,7.36,0.9757,198,0.1x3.6,3.65,1.54,0.55,0.71,13.0,0.02,11.5,left_knee,Baseline,False
+Locomotion,Jog backward,jog_backward_stop_004__A041,2,5.94,0.9829,174,0.1x2.8,2.9,1.26,0.4,0.735,9.2,0.02,10.3,right_knee,Basic Locomotion Neutral,False
+Dynamic,Small jump in place,neutral_jump_ff_180_R_001__A121,2,6.38,0.9894,198,0.1x0.8,0.91,1.4,0.49,0.714,5.9,0.0,9.5,right_ankle_pitch,Basic Locomotion Styles,False
+Dynamic,Jump for joy,jump_for_joy_R_001__A431_M,2,6.16,0.9839,8,0.1x0.1,0.45,0.26,0.97,0.663,6.3,0.01,15.4,left_elbow,Gestures,False
+Dynamic,Quarter-turn jump,turn_jump_0090_003__A023,2,6.12,0.9846,42,0.8x0.1,0.92,1.55,0.81,0.668,12.6,0.01,9.5,right_knee,Basic Locomotion Neutral,False
+Dynamic,Jumping jacks / exercise,exercise_1_001__A039,3,6.06,0.9856,650,0.0x0.1,0.21,0.16,1.02,0.663,4.9,0.06,12.8,left_shoulder_pitch,Sports,False

@@ -1,0 +1,236 @@
+{
+ "boneseed_lr25gj5b_it319k/results.json": {
+  "run": null,
+  "checkpoint": null,
+  "eval_minutes": 0.0,
+  "sets": {
+   "all": {
+    "kept": 142218,
+    "mean": 0.928,
+    "pooled": 0.9367,
+    "falls": 5612
+   },
+   "paper": {
+    "kept": 131840,
+    "mean": 0.9621,
+    "pooled": 0.9626,
+    "falls": 267
+   },
+   "broad": {
+    "kept": 129258,
+    "mean": 0.9633,
+    "pooled": 0.9651,
+    "falls": 106
+   },
+   "train": {
+    "kept": 129188,
+    "mean": 0.9634,
+    "pooled": 0.9652,
+    "falls": 72
+   }
+  },
+  "remaining": {
+   "Other motions": 42,
+   "Flips, rolls, cartwheels": 30,
+   "Jumps onto raised surfaces": 34
+  },
+  "hist": [
+   {
+    "b": "<0.60",
+    "n": 214
+   },
+   {
+    "b": "0.60",
+    "n": 104
+   },
+   {
+    "b": "0.65",
+    "n": 120
+   },
+   {
+    "b": "0.70",
+    "n": 194
+   },
+   {
+    "b": "0.75",
+    "n": 551
+   },
+   {
+    "b": "0.80",
+    "n": 1652
+   },
+   {
+    "b": "0.85",
+    "n": 5966
+   },
+   {
+    "b": "0.90",
+    "n": 23404
+   },
+   {
+    "b": "0.95",
+    "n": 97053
+   }
+  ],
+  "terms": {
+   "motion_global_root_pos": 0.4742,
+   "motion_global_root_ori": 0.4948,
+   "motion_body_pos": 0.9903,
+   "motion_body_ori": 0.9467,
+   "motion_body_lin_vel": 0.9791,
+   "motion_body_ang_vel": 0.9637,
+   "action_rate_l2": -0.0281,
+   "joint_limit": -0.0012
+  },
+  "share_ge_095": 0.7508,
+  "train_falls_names": [
+   "choreography1_injured_L_leg_001__A005",
+   "choreography1_injured_L_leg_001__A005_M",
+   "choreography1_injured_L_leg_001__A006",
+   "choreography1_injured_L_leg_001__A006_M",
+   "choreography1_injured_L_leg_001__A008",
+   "choreography1_injured_L_leg_001__A008_M",
+   "choreography1_injured_R_leg_001__A005",
+   "choreography1_injured_R_leg_001__A005_M",
+   "choreography1_injured_R_leg_001__A006",
+   "choreography1_injured_R_leg_001__A006_M",
+   "choreography1_injured_R_leg_001__A008",
+   "choreography1_injured_R_leg_001__A008_M",
+   "choreography1_relax_001__A005",
+   "choreography1_relax_001__A005_M",
+   "choreography1_relax_001__A006",
+   "choreography1_relax_001__A006_M",
+   "crutch_rise_up_R_001__A518",
+   "crutch_rise_up_R_fast_001__A519",
+   "crutches_fall_down_R_001__A518",
+   "crutches_rise_up_R_002__A517",
+   "dancing_routine_V001_001__A214",
+   "dancing_routine_V001_001__A214_M",
+   "dancing_routine_V001_001__A215",
+   "dancing_routine_V001_001__A215_M",
+   "dancing_routine_V001_001__A216",
+   "dancing_routine_V001_001__A216_M",
+   "dancing_routine_V001_001__A217",
+   "dancing_routine_V001_001__A217_M",
+   "dancing_routine_V001_001__A218",
+   "dancing_routine_V001_001__A218_M",
+   "faint_stand_up_lying_R_001__A495",
+   "fall_from_2m_panic_180_R_002__A304",
+   "fall_from_2m_panic_180_R_002__A304_M",
+   "fall_from_2m_panic_180_R_003__A304",
+   "fall_from_2m_panic_180_R_003__A304_M",
+   "flip_360_009__A416",
+   "high_jump_R_001__A295_M",
+   "high_jump_R_002__A317",
+   "high_jump_R_002__A374",
+   "high_jump_R_003__A374_M",
+   "jump_to_shoulder_roll_R_001__A304",
+   "jump_to_shoulder_roll_R_001__A304_M",
+   "jump_to_shoulder_roll_R_001__A305",
+   "jump_to_shoulder_roll_R_001__A305_M",
+   "jump_to_shoulder_roll_R_001__A415",
+   "jump_to_shoulder_roll_R_001__A415_M",
+   "jump_to_shoulder_roll_R_002__A304",
+   "jump_to_shoulder_roll_R_002__A304_M",
+   "jump_to_shoulder_roll_R_002__A305",
+   "jump_to_shoulder_roll_R_002__A305_M",
+   "jump_to_shoulder_roll_R_002__A415",
+   "jump_to_shoulder_roll_R_002__A415_M",
+   "jump_to_shoulder_roll_R_003__A304",
+   "jump_to_shoulder_roll_R_003__A304_M",
+   "jump_to_shoulder_roll_R_003__A305",
+   "jump_to_shoulder_roll_R_003__A305_M",
+   "jump_to_shoulder_roll_R_003__A415",
+   "jump_to_shoulder_roll_R_003__A415_M",
+   "jump_to_shoulder_roll_R_101__A416",
+   "jump_to_shoulder_roll_R_101__A416_M",
+   "jump_to_shoulder_roll_R_102__A416",
+   "jump_to_shoulder_roll_R_102__A416_M",
+   "jump_to_shoulder_roll_R_103__A416",
+   "jump_to_shoulder_roll_R_103__A416_M",
+   "kick_back_001__A492_M",
+   "kneeling_stop_002__A035",
+   "rest_R_001__A428",
+   "safety_roll_315_L_001__A416",
+   "safety_roll_315_L_003__A415",
+   "safety_roll_315_R_007__A234",
+   "safety_roll_315_R_009__A234",
+   "safety_roll_315_R_009__A235"
+  ],
+  "broad_falls_infeasible_ref": 54,
+  "top_groups": [
+   {
+    "g": "come_up_50cm_box_R",
+    "fails": 1952,
+    "clips": 1962,
+    "filtered": true
+   },
+   {
+    "g": "come_down_50cm_box_R",
+    "fails": 1182,
+    "clips": 1190,
+    "filtered": true
+   },
+   {
+    "g": "sitting_legs_bend_arms_back_start",
+    "fails": 231,
+    "clips": 254,
+    "filtered": true
+   },
+   {
+    "g": "sitting_legs_bend_arms_back_stop",
+    "fails": 220,
+    "clips": 284,
+    "filtered": true
+   },
+   {
+    "g": "sitting_legs_bend_arms_back_loop",
+    "fails": 190,
+    "clips": 262,
+    "filtered": true
+   },
+   {
+    "g": "lift_crate_come_up_50cm_box_R",
+    "fails": 130,
+    "clips": 130,
+    "filtered": true
+   },
+   {
+    "g": "sitting_legs_bend_arms_front_loop",
+    "fails": 126,
+    "clips": 304,
+    "filtered": true
+   },
+   {
+    "g": "sitting_legs_bend_arms_front_start",
+    "fails": 122,
+    "clips": 327,
+    "filtered": true
+   },
+   {
+    "g": "sit_on_heels_stop",
+    "fails": 116,
+    "clips": 230,
+    "filtered": true
+   },
+   {
+    "g": "lift_crate_come_down_50cm_box_R",
+    "fails": 110,
+    "clips": 110,
+    "filtered": true
+   },
+   {
+    "g": "sit_on_heels_loop",
+    "fails": 102,
+    "clips": 210,
+    "filtered": true
+   },
+   {
+    "g": "sitting_legs_bend_arms_front_stop",
+    "fails": 82,
+    "clips": 280,
+    "filtered": true
+   }
+  ]
+ }
+}

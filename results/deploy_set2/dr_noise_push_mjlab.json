@@ -1,0 +1,86 @@
+{
+ "mode": "stress",
+ "condition": "dr_noise_push_mjlab",
+ "condition_cfg": {
+  "dr": true,
+  "noise": true,
+  "delay": 0,
+  "push": [
+   [
+    1.0,
+    3.0
+   ],
+   {
+    "x": [
+     -0.5,
+     0.5
+    ],
+    "y": [
+     -0.5,
+     0.5
+    ],
+    "z": [
+     -0.2,
+     0.2
+    ],
+    "roll": [
+     -0.52,
+     0.52
+    ],
+    "pitch": [
+     -0.52,
+     0.52
+    ],
+    "yaw": [
+     -0.78,
+     0.78
+    ]
+   }
+  ]
+ },
+ "reps": 128,
+ "checkpoint": "/work/hdd/bjdf/jgao15/supermimic_official/logs/SuperMimic-GenCoord-G1/2026-11-25_15-40-42",
+ "seconds": 147.63808751106262,
+ "clips": {
+  "dancecards1_CD_normal_002__A008": {
+   "frames": 6814,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.9034397602081299,
+   "norm_return_min": 0.8626430630683899,
+   "drift_max_m_mean": 0.7169370651245117,
+   "drift_max_m_max": 1.6379331350326538,
+   "drift_end_m_mean": 0.0001925522374222055,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/waist_pitch_joint": 1.0,
+    "robot/left_ankle_pitch_joint": 1.0,
+    "robot/right_ankle_pitch_joint": 1.0
+   },
+   "steps_any_force_gt95pct_mean": 19.421875,
+   "peak_joint_vel_max": 30.20029067993164
+  },
+  "neutral_dancecard_idle_turn_001__A537": {
+   "frames": 4852,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.9241576194763184,
+   "norm_return_min": 0.889205276966095,
+   "drift_max_m_mean": 0.6233701705932617,
+   "drift_max_m_max": 1.7306392192840576,
+   "drift_end_m_mean": 0.00019254707149229944,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/left_ankle_pitch_joint": 1.0,
+    "robot/right_ankle_pitch_joint": 1.0,
+    "robot/right_hip_pitch_joint": 0.839
+   },
+   "steps_any_force_gt95pct_mean": 14.3125,
+   "peak_joint_vel_max": 15.620842933654785
+  }
+ }
+}

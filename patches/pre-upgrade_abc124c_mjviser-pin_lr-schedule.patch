@@ -1,0 +1,95 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index b1e1f5d..f0de921 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -16,6 +16,12 @@ dependencies = [
+     "viser>=1.0.24",
+ ]
+ 
++[tool.uv]
++# Local (Delta) fix: mjviser 0.0.17 requires mujoco-core>=4.0.1 (MuJoCo 4), which installs into
++# the same mujoco/ package dir and breaks mujoco~=3.16 (libmujoco.so.3.16.0 missing). The
++# authors' mjlab_research/uv.lock uses mjviser 0.0.16.
++constraint-dependencies = ["mjviser<0.0.17"]
++
+ [tool.uv.sources]
+ mjlab = { path = "../mjlab_research", editable = true }
+ 
+diff --git a/src/supermimic/runners/supermimic_runner.py b/src/supermimic/runners/supermimic_runner.py
+index 814b489..f914fe9 100644
+--- a/src/supermimic/runners/supermimic_runner.py
++++ b/src/supermimic/runners/supermimic_runner.py
+@@ -1,5 +1,6 @@
+ from __future__ import annotations
+ 
++import math
+ import time
+ from concurrent.futures import Future, ThreadPoolExecutor
+ from dataclasses import asdict, dataclass, field
+@@ -59,6 +60,13 @@ class BaseRunnerCfg:
+   termination_softness: float = 0.05
+   dynamics_hidden_dims: tuple[int, ...] = (2048, 2048, 2048)
+   wm: WorldModelLearnerCfg = field(default_factory=WorldModelLearnerCfg)
++  # Local addition (Delta reproduction): the paper's learning-rate schedule (Table A.5, "cosine decay to
++  # 0.03x over 250,000 iterations, then constant") for the world-model, actor and critic optimizers.
++  # "constant" (default) keeps the released behaviour.
++  lr_schedule: Literal["constant", "cosine"] = "constant"
++  lr_decay_iterations: int = 250_000
++  lr_final_ratio: float = 0.03
++  lr_update_interval: int = 1000
+ 
+ 
+ BpttCfg = Annotated[BpttPolicyLearnerCfg, tyro.conf.subcommand(name="bptt")]
+@@ -651,6 +659,41 @@ class SuperMimicRunner(BaseRunner[SuperMimicRunnerCfg]):
+     for actor_td in actor_inputs:
+       self.policy_learner.actor.update_normalization(actor_td)
+ 
++  def _apply_lr_schedule(self, step: int) -> None:
++    """Local addition: paper Table A.5 cosine decay of every learning rate to
++    ``lr_final_ratio`` x over ``lr_decay_iterations``, then constant, updated every
++    ``lr_update_interval`` iterations (piecewise constant). Adam's lr is a device
++    tensor (changed in place); Muon's lr is a Python float fixed when the update is
++    captured as a CUDA graph, so both captured updates are dropped and re-recorded
++    on their next call, in their original order (world model, then policy)."""
++    cfg = self.cfg
++    if cfg.lr_schedule == "constant" or step % cfg.lr_update_interval != 0:
++      return
++    t = min(step, cfg.lr_decay_iterations) / cfg.lr_decay_iterations
++    factor = cfg.lr_final_ratio + (1 - cfg.lr_final_ratio) * 0.5 * (1 + math.cos(math.pi * t))
++    if factor == self._lr_factor:
++      return
++    groups = [
++      (self.world_model_learner.optimizers, cfg.wm.lr),
++      (self.policy_learner.actor_optimizers, cfg.policy.lr),
++    ]
++    critic_optimizers = getattr(self.policy_learner, "critic_optimizers", None)
++    if critic_optimizers is not None:
++      groups.append((critic_optimizers, cfg.policy.lr))
++    for optimizers, base_lr in groups:
++      for optimizer in optimizers:
++        for group in optimizer.param_groups:
++          if torch.is_tensor(group["lr"]):
++            group["lr"].fill_(base_lr * factor)
++          else:
++            group["lr"] = base_lr * factor
++    for learner in (self.world_model_learner, self.policy_learner):
++      captured = getattr(learner, "_captured_update", None)
++      if captured is not None and captured._graph is not None:
++        captured._graph = None  # re-record with the new Muon lr
++    self._lr_factor = factor
++    print(f"[INFO] lr schedule: iteration {step}, lr factor {factor:.4f}", flush=True)
++
+   def run(self) -> None:
+     log_dir = self._create_log_dir()
+     self._init_wandb(log_dir)
+@@ -676,8 +719,10 @@ class SuperMimicRunner(BaseRunner[SuperMimicRunnerCfg]):
+     log_count = 0
+     uploader = ThreadPoolExecutor(max_workers=1)
+     upload: Future | None = None
++    self._lr_factor = 1.0
+ 
+     for step in range(self.cfg.max_iterations):
++      self._apply_lr_schedule(step)
+       num_collected_steps += self.step()
+ 
+       for _ in range(should_train(step)):
