@@ -55,7 +55,9 @@ GROUPS = [
     ("high_jump_R_003__A379", "High jump in place"),
     ("say_so_003__A467", "Dance with fast spin and hand twists"),
     ("jog_avoid_bump_spin_270_R_001__A243_M", "Jog and spin to dodge (needs ~6 m)"),
-    ("buckets_R_001__A531", "Basketball jump shot")]),
+    ("buckets_R_001__A531", "Basketball jump shot"),
+    ("throw_ball_002__A008_M", "Ball throws, mimed (29 s)"),
+    ("jump_and_land_professional_001__A001", "Professional jump and landing")]),
 ]
 
 names = json.load(open(f"{D}/motion_names.json"))

@@ -40,3 +40,5 @@ Training data includes Motion Data by Bones Studio (https://bones.studio/). Use 
 | 23 | 06_showcase/23_say_so_003__A467 | Dance with fast spin and hand twists | 9.86 | 0.9352 | 0.3x0.3 | pending | pending |
 | 24 | 06_showcase/24_jog_avoid_bump_spin_270_R_001__A243_M | Jog and spin to dodge (needs ~6 m) | 8.4 | 0.9369 | 0.2x5.8 | pending | pending |
 | 25 | 06_showcase/25_buckets_R_001__A531 | Basketball jump shot | 8.08 | 0.9333 | 0.3x0.5 | pending | pending |
+| 26 | 06_showcase/26_throw_ball_002__A008_M | Ball throws, mimed (29 s) | 29.42 | 0.9862 | 0.3x1.5 | pending | pending |
+| 27 | 06_showcase/27_jump_and_land_professional_001__A001 | Professional jump and landing | 12.52 | 0.9825 | 0.0x0.1 | pending | pending |
