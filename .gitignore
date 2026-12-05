@@ -24,3 +24,5 @@ deploy/select/big_moves.csv
 deploy/motion_list/**/reference.npz
 # final lr25gj5b checkpoint (weights + normalizer stats only, no motion data)
 !checkpoints/lr25gj5b_it319k/*.pt
+# report videos for GitHub Pages (simulation renders, no data files)
+!docs/set3_report/videos/*.mp4

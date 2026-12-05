@@ -1,12 +1,12 @@
 # SuperMimic (official code) on Delta: handoff
 
-As of 2026-12-04 · Jiajun Gao
+As of 2026-12-05 · Jiajun Gao
 
 ## Status at a glance
 
 Training and evaluation are finished. LAFAN1 is reproduced, and the BONES-SEED return is reproduced. BONES-SEED
 falls reach the paper's 1-GPU 3-hour number only with ~3× the training time. Deployment prep for a real Unitree
-G1 is done in simulation. One job is queued: the stress test of the 20-clip real-robot test set.
+G1 is done in simulation: all 20 chosen test motions pass the stress tests up to a 20 ms delay.
 
 | Piece | State |
 |---|---|
@@ -16,7 +16,7 @@ G1 is done in simulation. One job is queued: the stress test of the 20-clip real
 | BONES-SEED run `lr25gj5b` (paper settings, H200) | Done: 21 falls at 319k, 164 at ~3 h (paper 25 at 3 h) |
 | Checkpoint sweep + failure diagnosis | Done (takeoff too slow is the main failure onset) |
 | Deployment: ONNX export, 5 clips stress-tested | Done: 0 falls up to +20 ms latency; +40 ms fails |
-| Real-robot test set 3 (20 clips) | **Job 24998874 queued** (interactive, ≤ 1 h): export + videos + stress + packaging |
+| Real-robot test set 3 (20 clips) | Done 2026-12-05 (jobs 24998874 + 25000157): ONNX closed loop 0/20 falls, 0 falls in 12,800 stress runs ≤ 20 ms, +40 ms 182/2,560; report https://jiajun-gao.github.io/SuperMimic_reproduce/set3_report/ |
 | Real-robot test | Not started |
 | GitHub | Public: https://github.com/jiajun-gao/SuperMimic_reproduce (pushed 2026-12-04; personal details replaced by placeholders; `git clone --recursive` verified) |
 
@@ -40,8 +40,8 @@ G1 is done in simulation. One job is queued: the stress test of the 20-clip real
 **W&B-free mode (2026-12-04).** The repo copies of `delta/eval_tracking.py` and `deploy/deploy_check.py`
 accept `--run-config <json>` instead of `--wandb-path` (configs: `checkpoints/lr25gj5b_it319k/run_config.json`,
 `results/run_configs/`). The JSON-loaded config was checked equal to the W&B one; the GPU end-to-end test
-(`~/smo_eval/deploy/test_runconfig.sh`, W&B deliberately unreachable) is still to run after job 24998874.
-The live copy `~/smo_eval/deploy/deploy_check.py` was NOT changed (the queued job uses it); sync it afterwards.
+(`~/smo_eval/deploy/test_runconfig.sh`, W&B deliberately unreachable) runs after job 25000157. Live copies of both
+scripts were synced with the repo on 2026-12-04 (plus the fix for > 5 clips in the ONNX closed loop).
 
 **Live copies vs this repo.** The scripts in this repo are copies. The copies that jobs actually ran, with
 absolute paths into them, are `/work/nvme/.../SuperMimic_official/delta/` (= `delta/`) and `~/smo_eval/`
@@ -88,8 +88,8 @@ mirror any change in both places.
 
 ## Next steps
 
-1. When job 24998874 ends: read `~/smo_eval/deploy/set3/export/README.md` and `manifest.csv`; drop any clip that
-   falls under `dr_noise` or `dr_noise_delay1`; write the set-3 report page (videos in `set3/results/videos/web/`).
+1. W&B-free end-to-end GPU test (`deploy/test_runconfig.sh`) is chained to run after job 25000157; check its log
+   (`~/smo_eval/deploy/LOGPATH_RUNCONFIG`) for `[test] PASS`, then note it here.
 2. Robot side: build the goal window (10 reference frames at t + 5k from `reference.npz`) and the observation
    exactly as in each clip's `deploy_contract.json`; keep end-to-end latency ≤ 20 ms. The stock mjlab/BeyondMimic
    tracking controller does not build this goal window.

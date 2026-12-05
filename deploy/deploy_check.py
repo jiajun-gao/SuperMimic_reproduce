@@ -338,7 +338,7 @@ if args.mode == "onnx":
 
   exported = export_onnx()
   ort_pols = [DeployPolicy(x["onnx"], x["ref"], ort) for x in exported]
-  yaw_off = np.array([0.0, 1.3, -2.1, 0.7, -0.4])[:n_clips]  # fake IMU heading offsets
+  yaw_off = np.resize(np.array([0.0, 1.3, -2.1, 0.7, -0.4]), n_clips)  # fake IMU heading offsets, cycled over clips
   max_obs_diff = np.zeros(n_clips)
   max_act_diff = np.zeros(n_clips)
 

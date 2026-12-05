@@ -1,0 +1,182 @@
+<title>G1 Test Set 3</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: pre-flight test report for 20 real-robot motions
+   IDEA a lab test sheet: footage first, then the pass/fail matrix per clip and condition
+   PICTURE video player of the ONNX policy in simulation (ghost = reference) with group and clip selectors
+   COLOUR ice ground, deep ink, hot pink only for falls and limits; night = ink ground (same as the 11-30 deploy page)
+   TYPE Space Grotesk 500/600 headings and figures + Inter text
+   LAYOUT laptop: title + stamp, player (2/3) beside clip figures (1/3), full-width matrix; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e3f3f8);--soft:light-dark(#3d5c68,#9fc0cc);--card:light-dark(#ffffff,#0c2f3d);--rule:light-dark(#b7d6e0,#1d4a5a);--pink:#ff2e7e;--pinkbg:light-dark(#ffe1ec,#4a1430);--bar:light-dark(#06222e,#bfe3ee)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05}
+h1{font-size:clamp(32px,4.4vw,48px);font-weight:600;margin:0 0 10px}
+h2{font-size:clamp(24px,2.6vw,30px);font-weight:600;margin:0 0 8px}
+.lede{font-size:17px;max-width:72ch;margin:0}
+.lede b{color:var(--pink)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:22px}
+.stamp{border:2px solid var(--ink);border-radius:10px;padding:8px 14px;font:600 15px "Space Grotesk",sans-serif;white-space:nowrap;transform:rotate(-2deg)}
+.stamp span{display:block;font-size:13px;font-weight:500;color:var(--soft)}
+.stage{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.player{background:#06222e;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.player video{width:100%;aspect-ratio:16/9;display:block;background:#06222e}
+.novid{aspect-ratio:16/9;display:grid;place-items:center;color:#9fc0cc;font-size:15px;padding:20px;text-align:center}
+.bar{display:flex;flex-wrap:wrap;gap:6px;padding:10px 10px 0;background:#0c2f3d}
+.bar button{font:500 15px Inter,sans-serif;color:#e3f3f8;background:transparent;border:1px solid #2c5b6c;border-radius:8px;padding:9px 13px;min-height:44px;cursor:pointer}
+.bar button:hover{border-color:#9fc0cc}
+.bar button[aria-pressed=true]{background:#e3f3f8;color:#06222e;border-color:#e3f3f8}
+.bar button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.bar.clipbar{padding-bottom:10px}
+.bar.clipbar button{font-size:14px;padding:8px 11px}
+.legend{font-size:13px;color:#9fc0cc;padding:0 12px 12px;background:#0c2f3d;margin:0}
+.side{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.side h3{font-size:22px;margin:0}
+.side .sub{margin:-8px 0 0;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+.side p{margin:0;font-size:15px;color:var(--soft)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin:0}
+.figs div{border-top:1px solid var(--rule);padding-top:8px}
+.figs dt{font-size:13px;color:var(--soft)}
+.figs dd{margin:0;font:600 24px/1.1 "Space Grotesk",sans-serif;white-space:nowrap}
+.figs dd small{font:500 13px Inter,sans-serif;color:var(--soft)}
+.warn{color:var(--pink)}
+.scroll{overflow-x:auto}
+table.m{border-collapse:collapse;width:100%;min-width:760px;margin-top:16px;font-size:14px}
+table.m th{font-size:13px;color:var(--soft);font-weight:600;text-align:left;padding:8px 6px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+table.m th small{display:block;font-weight:400}
+table.m td{padding:6px;border-bottom:1px solid var(--rule);vertical-align:middle}
+table.m td.clip{font-weight:500;max-width:240px}
+table.m td.clip small{display:block;color:var(--soft);font-weight:400;font-size:13px;overflow-wrap:anywhere}
+table.m tr.grp td{font:600 15px "Space Grotesk",sans-serif;padding-top:14px;border-bottom:1px solid var(--ink)}
+.cell{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 6px;align-items:center}
+.track{height:8px;background:color-mix(in srgb,var(--rule) 55%,transparent);border-radius:4px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--bar);border-radius:4px}
+.val{font:600 14px "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.meta{grid-column:1/-1;font-size:13px;color:var(--soft);white-space:nowrap}
+td.bad{background:var(--pinkbg)}
+td.bad .track i{background:var(--pink)}
+td.bad .meta b{color:var(--pink)}
+table.m tr.tot td{font-weight:600;border-bottom:2px solid var(--ink)}
+.scalehint{font-size:13px;color:var(--soft);margin-top:8px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:16px}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px}
+.box h3{font-size:19px;margin:0 0 8px}
+.box p,.box li{font-size:15px;margin:0 0 6px}
+.box ul,.box ol{padding-left:20px;margin:0}
+code{font-size:13px;overflow-wrap:anywhere;background:color-mix(in srgb,var(--rule) 45%,transparent);padding:1px 4px;border-radius:4px}
+.paths{font-size:14px;color:var(--soft);margin-top:18px}
+@media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.top{grid-template-columns:minmax(0,1fr)}.stamp{justify-self:start}}
+</style>
+
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>All 20 test motions hold up in simulation up to a 20 ms delay</h1>
+      <p class="lede" id="lede">The exported policy (run lr25gj5b, iteration 319k) tracked every clip without a fall under the training randomization, sensor noise, pushes and a 20&nbsp;ms delay. <b>A 40&nbsp;ms delay causes falls</b>, worst in the crouch walk, so the robot loop must stay under 20&nbsp;ms.</p>
+    </div>
+    <div class="stamp" id="stamp"></div>
+  </div>
+  <div class="stage">
+    <div class="player">
+      <div id="screen"></div>
+      <div class="bar" id="groups" aria-label="Motion group"></div>
+      <div class="bar clipbar" id="clipsbar" aria-label="Clip"></div>
+      <p class="legend">Solid robot: the exported ONNX policy driving the MuJoCo-Warp simulator from robot-measurable signals only. Translucent: the reference motion. Real speed.</p>
+    </div>
+    <aside class="side" id="side"></aside>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Falls appear only with a 40 ms delay</h2>
+  <p class="lede">128 rollouts per clip and condition (PyTorch policy, same actions as the ONNX). Bars show the normalized return from 0.70 (left) to 1.00 (right); drift is the mean largest distance from the reference path. Pushes never appeared in training.</p>
+  <div class="scroll"><table class="m" id="matrix"></table></div>
+  <p class="scalehint">Pink cells contain falls.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Before the robot moves</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>Files</h3>
+      <ul>
+        <li>Robot folder on Delta: <code>~/smo_eval/deploy/motion_list/</code>, 5 groups, one folder per clip with <code>reference.npz</code>, <code>deploy_contract.json</code> and <code>policy.onnx</code>.</li>
+        <li>Per-clip ONNX exports from this run: <code>~/smo_eval/deploy/set3/export/</code>.</li>
+        <li>Public copy without motion data (license): <code>deploy/motion_list/</code> in github.com/jiajun-gao/SuperMimic_reproduce.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Robot-side code</h3>
+      <ul>
+        <li>Use only the ONNX output <code>actions</code>; build the 10-frame goal window (t, t+5 … t+45) from <code>reference.npz</code>.</li>
+        <li>Observation: last 10 frames of gravity, gyro, joint position − default, joint velocity, last action, grouped by signal.</li>
+        <li id="checks">Export checks: numpy observation and ONNX action match the PyTorch path.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Test order</h3>
+      <ol>
+        <li>Measure the full loop latency (≤ 20 ms).</li>
+        <li>Move slowly to the first frame over 2–3 s; hold or damp at the end. Gantry and e-stop.</li>
+        <li>Balance & squat and crate lift in place, then walks (clear ~4 m), spins and dances, airborne last.</li>
+        <li>Crate clips 10–14 are one sequence; start with an empty box, no mass was simulated.</li>
+      </ol>
+    </div>
+  </div>
+  <p class="paths">Simulation only; no hardware test yet. Robot-side observation reference implementation: <code>DeployPolicy</code> in <code>deploy/deploy_check.py</code>. Training data includes Motion Data by Bones Studio (bones.studio).</p>
+</div></section>
+
+<script>
+{
+const D=/*DATA*/;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[m]);
+const ok=D.totals.filter((t,j)=>j!==3).reduce((a,t)=>a+t[1],0), okF=D.totals.filter((t,j)=>j!==3).reduce((a,t)=>a+t[0],0);
+document.getElementById('stamp').innerHTML=`${okF} falls in ${ok.toLocaleString('en-US')} runs<span>all conditions ≤ 20 ms delay</span>`;
+const d40=D.totals[3];
+if(D.onnxMaxAct!==null) document.getElementById('checks').textContent=`Export checks: numpy observation vs PyTorch ≤ ${D.onnxMaxObs.toExponential(0)}, ONNX vs PyTorch action ≤ ${D.onnxMaxAct.toFixed(3)} (GPU TF32 vs CPU).`;
+const groups=[...new Set(D.clips.map(c=>c.group))];
+const screen=document.getElementById('screen'),gbar=document.getElementById('groups'),cbar=document.getElementById('clipsbar'),side=document.getElementById('side');
+let cur=0;
+function fig(t,v,sub,warn){return `<div><dt>${t}</dt><dd class="${warn?'warn':''}">${v}${sub?` <small>${sub}</small>`:''}</dd></div>`}
+function show(i){
+  cur=i; const c=D.clips[i];
+  [...gbar.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===c.group?'true':'false'));
+  const inG=D.clips.map((x,k)=>[x,k]).filter(([x])=>x.group===c.group);
+  cbar.innerHTML=inG.map(([x,k])=>`<button type="button" data-i="${k}" aria-pressed="${k===i}">${x.no}. ${esc(x.label)}</button>`).join('');
+  screen.innerHTML=c.video?`<video controls muted playsinline preload="metadata" src="videos/${esc(c.id)}.mp4"></video>`:`<div class="novid">Video not rendered for this clip.</div>`;
+  const f40=c.cells[3][0], o=c.onnx;
+  side.innerHTML=`<h3>${c.no}. ${esc(c.label)}</h3><p class="sub">${esc(c.id)}</p>
+   <dl class="figs">
+    ${fig('Return, nominal',c.cells[0][1].toFixed(3))}
+    ${fig('Falls ≤ 20 ms',c.cells.filter((x,j)=>j!==3).reduce((a,x)=>a+x[0],0),'of 640')}
+    ${fig('Falls at 40 ms',f40,'of 128',f40>0)}
+    ${fig('Length',c.dur.toFixed(1)+' s')}
+    ${fig('Floor area',c.fp+' m',c.path.toFixed(1)+' m path')}
+    ${fig('ONNX closed loop',o?o.ret.toFixed(3):'—',o?(o.falls?o.falls+' fall':'0 falls'):'')}
+    ${fig('Peak joint speed',c.qd+' rad/s','with randomization',c.qd>20)}
+    ${fig('Steps near torque limit',c.sat+'%',esc(c.satJoint),c.sat>=1)}
+   </dl>
+   <p>Lowest pelvis height ${c.zmin.toFixed(2)} m, top root speed ${c.vmax.toFixed(1)} m/s.${o?` Fake IMU heading offset ${o.yaw} rad, removed by the start-up alignment.`:''}</p>`;
+}
+gbar.innerHTML=groups.map(g=>`<button type="button" data-g="${esc(g)}">${esc(g)}</button>`).join('');
+gbar.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(D.clips.findIndex(c=>c.group===b.dataset.g))});
+cbar.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('video'))return;if(e.key==='ArrowRight')show((cur+1)%D.clips.length);if(e.key==='ArrowLeft')show((cur+D.clips.length-1)%D.clips.length)});
+show(0);
+const pct=r=>Math.max(0,Math.min(100,(r-.7)/.3*100));
+let h=`<thead><tr><th>Clip</th>`+D.conds.map(([n,s])=>`<th>${esc(n)}<small>${esc(s)}</small></th>`).join('')+`</tr></thead><tbody>`;
+let g0='';
+for(const c of D.clips){
+  if(c.group!==g0){g0=c.group;h+=`<tr class="grp"><td colspan="7">${esc(g0)}</td></tr>`}
+  h+=`<tr><td class="clip">${c.no}. ${esc(c.label)}<small>${c.dur.toFixed(1)} s</small></td>`+c.cells.map(([f,r,d])=>`<td class="${f>0?'bad':''}"><div class="cell"><div class="track"><i style="width:${pct(r)}%"></i></div><span class="val">${r.toFixed(3)}</span><span class="meta">${f>0?`<b>${f}/128 falls</b>`:'0 falls'} · ${d.toFixed(2)} m</span></div></td>`).join('')+`</tr>`;
+}
+h+=`<tr class="tot"><td class="clip">All 20 clips</td>`+D.totals.map(([f,n])=>`<td class="${f>0?'bad':''}">${f.toLocaleString('en-US')} / ${n.toLocaleString('en-US')} falls</td>`).join('')+`</tr></tbody>`;
+document.getElementById('matrix').innerHTML=h;
+}
+</script>

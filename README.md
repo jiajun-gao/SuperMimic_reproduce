@@ -14,7 +14,7 @@ This repository holds only our own code. The upstream code is not vendored; see 
 | LAFAN1, 40 clips, normalized return | 0.82 after 1.2 h on 1×H100 | **0.870**, 1/40 falls (run `p97n5bvh`, 34k it, 3.7 h on 1×A40, default config) |
 | BONES-SEED, filtered set, falls | 25 after 3 h on 1×H100; 0 after 9.8 h on 2×H100 | **21** after 9.8 h on 1×H200 (run `lr25gj5b`, 319k it, paper settings); 164 at ~3 h |
 | BONES-SEED, return | > 0.90 | 0.963 on our 129,188-clip training set |
-| Real-G1 readiness (sim) | — | ONNX export matches PyTorch (action diff ≤ 0.008); 0 falls under training DR, noise, pushes and +20 ms latency; +40 ms latency breaks it |
+| Real-G1 readiness (sim) | — | 20 test motions ([report with videos](https://jiajun-gao.github.io/SuperMimic_reproduce/set3_report/)): ONNX export matches PyTorch (action diff ≤ 0.008); **0 falls in 12,800 runs** under training DR, sensor noise, pushes and +20 ms latency; +40 ms latency: 182/2,560 falls |
 
 Notes:
 - "Filtered set" = our reconstruction of the paper's App. E filters (names + physics checks): 129,454 clips vs
@@ -49,6 +49,7 @@ Re-evaluating `d3chonww` on the new simulator reproduced its old score (return 0
 | `analysis/` | BONES-SEED subsets and App. E feasibility check, checkpoint sweep and failure-onset diagnosis, training curves, metadata-based content audit |
 | `deploy/` | `deploy_check.py`: ONNX export + closed loop from onnxruntime with a numpy observation builder, and stress tests (DR, noise, latency, pushes). `select/`: motion candidate selection for the real robot. `set3/`: the 20-clip real-robot test set. `page/`: report page source |
 | `deploy/motion_list/` | **The 20 real-G1 test motions**: policy-only `policy.onnx` (input `obs`, output `actions`), one `deploy_contract.json` per clip in 5 groups, `manifest.csv`. The motion references (`reference.npz`) are not included (BONES-SEED license); regenerate them with `deploy/set3/export_quick.py --refs-only` |
+| `docs/` | GitHub Pages site: `set3_report/` = the 20-motion test report with simulation videos |
 | `checkpoints/lr25gj5b_it319k/` | **The final checkpoint** used on the robot (`actor.pt`, `world_model.pt`, `critic.pt`, 79 MB) with a model card |
 | `HANDOFF.md` | Current status, where every file lives on Delta, next steps, and a start guide for whoever takes over |
 | `upstream/` | The official code as submodules: `supermimic` @ deaf759, `mjlab_research` @ 6ea3e57 (siblings) |
