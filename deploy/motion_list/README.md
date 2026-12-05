@@ -11,7 +11,7 @@ Keep end-to-end latency <= 20 ms (40 ms fell in simulation). The crate clips 10-
 
 Training data includes Motion Data by Bones Studio (https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement.
 
-**Simulation stress test (2026-12-04/05):** 128 rollouts per clip and condition on the tested clips. 0 falls under nominal physics, training randomization + sensor noise, +20 ms delay, light and strong pushes (12,800 runs). +40 ms delay: 182/2560 falls, so keep end-to-end latency <= 20 ms. Columns `falls_*` / `ret_*` in `manifest.csv`; `pending` = not tested yet.
+**Simulation stress test (2026-12-04/05):** 128 rollouts per clip and condition on the tested clips. 0 falls under nominal physics, training randomization + sensor noise, +20 ms delay, light and strong pushes (17,280 runs). +40 ms delay: 415/3456 falls, so keep end-to-end latency <= 20 ms. Columns `falls_*` / `ret_*` in `manifest.csv`; `pending` = not tested yet.
 
 | # | folder | what | s | sim return | footprint m | falls <=20 ms | falls 40 ms |
 |---|---|---|---|---|---|---|---|

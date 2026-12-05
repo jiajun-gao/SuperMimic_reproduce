@@ -171,7 +171,14 @@
  "group": "High-impact showcase (added 2026-12-05)",
  "policy": "lr25gj5b final checkpoint (iteration 319k)",
  "export": "public copy 2026-12-04",
- "stress_test": "pending",
+ "stress_test": {
+  "nominal": "0/128 falls",
+  "dr_noise": "0/128 falls",
+  "delay20ms": "0/128 falls",
+  "delay40ms": "43/128 falls",
+  "push_light": "0/128 falls",
+  "push_strong": "0/128 falls"
+ },
  "onnx_file": "../../policy.onnx (shared by all clips; policy-only: input obs, output actions)",
  "attribution": "Training data includes Motion Data by Bones Studio (https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement."
 }

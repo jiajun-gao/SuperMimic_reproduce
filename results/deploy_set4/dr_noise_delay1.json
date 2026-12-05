@@ -1,0 +1,162 @@
+{
+ "mode": "stress",
+ "condition": "dr_noise_delay1",
+ "condition_cfg": {
+  "dr": true,
+  "noise": true,
+  "delay": 1,
+  "push": null
+ },
+ "reps": 128,
+ "checkpoint": "/work/hdd/bjdf/jgao15/supermimic_official/logs/SuperMimic-GenCoord-G1/2026-11-25_15-40-42",
+ "seconds": 66.21463799476624,
+ "clips": {
+  "dance_basic_cross_turn_full_R_fast_002__A307": {
+   "frames": 242,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.8811185359954834,
+   "norm_return_min": 0.6379570364952087,
+   "drift_max_m_mean": 0.18637296557426453,
+   "drift_max_m_max": 0.7702521681785583,
+   "drift_end_m_mean": 2.7033695005229674e-05,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/right_hip_pitch_joint": 1.0,
+    "robot/left_hip_roll_joint": 1.0,
+    "robot/left_hip_pitch_joint": 1.0
+   },
+   "steps_any_force_gt95pct_mean": 2.3046875,
+   "peak_joint_vel_max": 28.164470672607422
+  },
+  "high_jump_R_003__A379": {
+   "frames": 213,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.8872469663619995,
+   "norm_return_min": 0.8217369318008423,
+   "drift_max_m_mean": 0.11551390588283539,
+   "drift_max_m_max": 0.3367123007774353,
+   "drift_end_m_mean": 2.7039644919568673e-05,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/left_hip_pitch_joint": 1.0,
+    "robot/left_ankle_pitch_joint": 1.0,
+    "robot/waist_roll_joint": 1.0
+   },
+   "steps_any_force_gt95pct_mean": 15.484375,
+   "peak_joint_vel_max": 43.23259353637695
+  },
+  "say_so_003__A467": {
+   "frames": 493,
+   "rollouts": 128,
+   "falls": 2,
+   "fall_rate": 0.015625,
+   "fall_steps": [
+    462,
+    469
+   ],
+   "norm_return_mean": 0.8839280605316162,
+   "norm_return_min": 0.7556573748588562,
+   "drift_max_m_mean": 0.1866168975830078,
+   "drift_max_m_max": 0.9402905106544495,
+   "drift_end_m_mean": 2.703772042877972e-05,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/right_shoulder_pitch_joint": 1.0,
+    "robot/left_hip_pitch_joint": 1.0,
+    "robot/right_hip_pitch_joint": 1.0
+   },
+   "steps_any_force_gt95pct_mean": 19.2421875,
+   "peak_joint_vel_max": 28.10713005065918
+  },
+  "jog_avoid_bump_spin_270_R_001__A243_M": {
+   "frames": 420,
+   "rollouts": 128,
+   "falls": 3,
+   "fall_rate": 0.0234375,
+   "fall_steps": [
+    168,
+    232,
+    255
+   ],
+   "norm_return_mean": 0.8534386157989502,
+   "norm_return_min": 0.21696065366268158,
+   "drift_max_m_mean": 0.3347194492816925,
+   "drift_max_m_max": 1.065268635749817,
+   "drift_end_m_mean": 2.7029576813220046e-05,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/right_shoulder_roll_joint": 1.0,
+    "robot/right_shoulder_pitch_joint": 1.0,
+    "robot/right_hip_pitch_joint": 1.0
+   },
+   "steps_any_force_gt95pct_mean": 20.0625,
+   "peak_joint_vel_max": 31.505855560302734
+  },
+  "buckets_R_001__A531": {
+   "frames": 404,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.9004915952682495,
+   "norm_return_min": 0.8229488134384155,
+   "drift_max_m_mean": 0.1591135412454605,
+   "drift_max_m_max": 0.4801700711250305,
+   "drift_end_m_mean": 2.7026919269701466e-05,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/waist_pitch_joint": 1.0,
+    "robot/waist_roll_joint": 1.0,
+    "robot/right_ankle_pitch_joint": 1.0
+   },
+   "steps_any_force_gt95pct_mean": 2.5234375,
+   "peak_joint_vel_max": 23.65548324584961
+  },
+  "throw_ball_002__A008_M": {
+   "frames": 1471,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.9746781587600708,
+   "norm_return_min": 0.9639403820037842,
+   "drift_max_m_mean": 0.13661372661590576,
+   "drift_max_m_max": 0.2764139175415039,
+   "drift_end_m_mean": 2.7019230401492678e-05,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/waist_pitch_joint": 1.0,
+    "robot/left_ankle_pitch_joint": 1.0,
+    "robot/right_ankle_pitch_joint": 0.937
+   },
+   "steps_any_force_gt95pct_mean": 1.640625,
+   "peak_joint_vel_max": 26.127620697021484
+  },
+  "jump_and_land_professional_001__A001": {
+   "frames": 626,
+   "rollouts": 128,
+   "falls": 0,
+   "fall_rate": 0.0,
+   "fall_steps": [],
+   "norm_return_mean": 0.9652704000473022,
+   "norm_return_min": 0.9520968198776245,
+   "drift_max_m_mean": 0.10606884211301804,
+   "drift_max_m_max": 0.2180759757757187,
+   "drift_end_m_mean": 2.70281670964323e-05,
+   "peak_force_ratio_max": 1.0,
+   "peak_force_top3": {
+    "robot/right_ankle_pitch_joint": 1.0,
+    "robot/waist_pitch_joint": 1.0,
+    "robot/left_ankle_pitch_joint": 1.0
+   },
+   "steps_any_force_gt95pct_mean": 12.3046875,
+   "peak_joint_vel_max": 30.793867111206055
+  }
+ }
+}
