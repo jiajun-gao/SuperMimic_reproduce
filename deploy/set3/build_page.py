@@ -4,7 +4,7 @@
 import csv, json, os, shutil
 
 H = os.path.expanduser("~/smo_eval/deploy/set3")
-R = f"{H}/results"
+RDIRS = [os.path.expanduser(f"~/smo_eval/deploy/{d}/results") for d in ("set3", "set4")]
 OUT = f"{H}/page"
 CONDS = [("nominal", "Nominal", "benchmark setting"),
          ("dr_noise", "Randomization + noise", "friction, CoM, encoder bias, sensor noise"),
@@ -13,16 +13,27 @@ CONDS = [("nominal", "Nominal", "benchmark setting"),
          ("dr_noise_push_light", "+ light pushes", "±0.3 m/s every 2–4 s"),
          ("dr_noise_push_mjlab", "+ strong pushes", "±0.5 m/s every 1–3 s")]
 GROUPS = {"01_walk_jog": "Walk & jog", "02_balance_squat": "Balance & squat", "03_crate_sequence": "Crate carry",
-          "04_spin_dance": "Spin & dance", "05_airborne": "Airborne"}
-res = {c: json.load(open(f"{R}/{c}.json"))["clips"] for c, _, _ in CONDS}
-cl = json.load(open(f"{R}/onnx_closed_loop.json"))["clips"] if os.path.exists(f"{R}/onnx_closed_loop.json") else {}
+          "04_spin_dance": "Spin & dance", "05_airborne": "Airborne", "06_showcase": "Showcase"}
+res = {c: {} for c, _, _ in CONDS}
+cl, vids = {}, {}
+for R in RDIRS:  # merge test sets 3 and 4
+  for c, _, _ in CONDS:
+    if os.path.exists(f"{R}/{c}.json"):
+      res[c].update(json.load(open(f"{R}/{c}.json"))["clips"])
+  if os.path.exists(f"{R}/onnx_closed_loop.json"):
+    cl.update(json.load(open(f"{R}/onnx_closed_loop.json"))["clips"])
+  for v in (os.listdir(f"{R}/videos/web") if os.path.isdir(f"{R}/videos/web") else []):
+    vids[v[:-4]] = f"{R}/videos/web/{v}"
 man = list(csv.DictReader(open(f"{H}/../motion_list/manifest.csv")))
 os.makedirs(f"{OUT}/videos", exist_ok=True)
 clips = []
 for m in man:
   n = m["clip"]
-  v = f"{R}/videos/web/{n}.mp4"
-  has_v = os.path.exists(v)
+  if not all(n in res[c] for c, _, _ in CONDS):
+    print(f"[page] skip {n}: no stress results yet")
+    continue
+  v = vids.get(n, "")
+  has_v = bool(v) and os.path.exists(v)
   if has_v:
     shutil.copy2(v, f"{OUT}/videos/{n}.mp4")
   dn = res["dr_noise"][n]

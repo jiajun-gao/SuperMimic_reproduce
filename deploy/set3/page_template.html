@@ -77,7 +77,7 @@ code{font-size:13px;overflow-wrap:anywhere;background:color-mix(in srgb,var(--ru
 <section class="band"><div class="wrap">
   <div class="top">
     <div>
-      <h1>All 20 test motions hold up in simulation up to a 20 ms delay</h1>
+      <h1 id="h1">All test motions hold up in simulation up to a 20 ms delay</h1>
       <p class="lede" id="lede">The exported policy (run lr25gj5b, iteration 319k) tracked every clip without a fall under the training randomization, sensor noise, pushes and a 20&nbsp;ms delay. <b>A 40&nbsp;ms delay causes falls</b>, worst in the crouch walk, so the robot loop must stay under 20&nbsp;ms.</p>
     </div>
     <div class="stamp" id="stamp"></div>
@@ -106,8 +106,8 @@ code{font-size:13px;overflow-wrap:anywhere;background:color-mix(in srgb,var(--ru
     <div class="box">
       <h3>Files</h3>
       <ul>
-        <li>Robot folder on Delta: <code>~/smo_eval/deploy/motion_list/</code>, 5 groups, one folder per clip with <code>reference.npz</code>, <code>deploy_contract.json</code> and <code>policy.onnx</code>.</li>
-        <li>Per-clip ONNX exports from this run: <code>~/smo_eval/deploy/set3/export/</code>.</li>
+        <li>Robot folder on Delta: <code>~/smo_eval/deploy/motion_list/</code>, one folder per group and clip with <code>reference.npz</code>, <code>deploy_contract.json</code> and <code>policy.onnx</code>.</li>
+        <li>Per-clip ONNX exports from the test runs: <code>~/smo_eval/deploy/set3/results/onnx/</code>, <code>set4/results/onnx/</code>.</li>
         <li>Public copy without motion data (license): <code>deploy/motion_list/</code> in github.com/jiajun-gao/SuperMimic_reproduce.</li>
       </ul>
     </div>
@@ -124,7 +124,7 @@ code{font-size:13px;overflow-wrap:anywhere;background:color-mix(in srgb,var(--ru
       <ol>
         <li>Measure the full loop latency (≤ 20 ms).</li>
         <li>Move slowly to the first frame over 2–3 s; hold or damp at the end. Gantry and e-stop.</li>
-        <li>Balance & squat and crate lift in place, then walks (clear ~4 m), spins and dances, airborne last.</li>
+        <li>Balance & squat and crate lift in place, then walks (clear ~4 m; ~6 m for the jog-and-spin), spins and dances, jumps last.</li>
         <li>Crate clips 10–14 are one sequence; start with an empty box, no mass was simulated.</li>
       </ol>
     </div>
@@ -138,6 +138,10 @@ const D=/*DATA*/;
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[m]);
 const ok=D.totals.filter((t,j)=>j!==3).reduce((a,t)=>a+t[1],0), okF=D.totals.filter((t,j)=>j!==3).reduce((a,t)=>a+t[0],0);
 document.getElementById('stamp').innerHTML=`${okF} falls in ${ok.toLocaleString('en-US')} runs<span>all conditions ≤ 20 ms delay</span>`;
+{const n=D.clips.length, bad=D.clips.filter(c=>c.cells.some((x,j)=>j!==3&&x[0]>0));
+ const w=[...D.clips].sort((a,b)=>b.cells[3][0]-a.cells[3][0])[0];
+ document.getElementById('h1').textContent=bad.length?`${n-bad.length} of ${n} test motions hold up in simulation up to a 20 ms delay`:`All ${n} test motions hold up in simulation up to a 20 ms delay`;
+ document.getElementById('lede').innerHTML=`The exported policy (run lr25gj5b, iteration 319k) ${bad.length?`fell in ${bad.length} clip(s) even at ≤ 20 ms: ${bad.map(c=>esc(c.no+'. '+c.label)).join(', ')}.`:'tracked every clip without a fall under the training randomization, sensor noise, pushes and a 20&nbsp;ms delay.'} <b>A 40&nbsp;ms delay causes falls</b>${w.cells[3][0]>0?`, worst in ${esc(w.label.toLowerCase())} (${w.cells[3][0]}/128)`:''}, so the robot loop must stay under 20&nbsp;ms.`;}
 const d40=D.totals[3];
 if(D.onnxMaxAct!==null) document.getElementById('checks').textContent=`Export checks: numpy observation vs PyTorch ≤ ${D.onnxMaxObs.toExponential(0)}, ONNX vs PyTorch action ≤ ${D.onnxMaxAct.toFixed(3)} (GPU TF32 vs CPU).`;
 const groups=[...new Set(D.clips.map(c=>c.group))];
