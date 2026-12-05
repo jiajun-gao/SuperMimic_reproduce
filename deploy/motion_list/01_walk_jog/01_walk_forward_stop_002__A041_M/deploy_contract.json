@@ -171,8 +171,6 @@
  "group": "Walking and jogging",
  "policy": "lr25gj5b final checkpoint (iteration 319k)",
  "export": "public copy 2026-12-04",
- "onnx_file": "../../policy.onnx (shared by all clips; policy-only: input obs, output actions)",
- "attribution": "Training data includes Motion Data by Bones Studio (https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement.",
  "stress_test": {
   "nominal": "0/128 falls",
   "dr_noise": "0/128 falls",
@@ -180,5 +178,7 @@
   "delay40ms": "5/128 falls",
   "push_light": "0/128 falls",
   "push_strong": "0/128 falls"
- }
+ },
+ "onnx_file": "../../policy.onnx (shared by all clips; policy-only: input obs, output actions)",
+ "attribution": "Training data includes Motion Data by Bones Studio (https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement."
 }

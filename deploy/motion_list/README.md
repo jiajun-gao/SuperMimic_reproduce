@@ -11,7 +11,7 @@ Keep end-to-end latency <= 20 ms (40 ms fell in simulation). The crate clips 10-
 
 Training data includes Motion Data by Bones Studio (https://bones.studio/). Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement.
 
-**Simulation stress test done (job 24998874, 2026-12-04):** 128 rollouts per clip and condition. 0 falls under nominal physics, training randomization + sensor noise, +20 ms delay, light and strong pushes (12,800 runs). +40 ms delay: 182/2560 falls, so keep end-to-end latency <= 20 ms. Columns `falls_*` / `ret_*` in `manifest.csv`.
+**Simulation stress test (2026-12-04/05):** 128 rollouts per clip and condition on the tested clips. 0 falls under nominal physics, training randomization + sensor noise, +20 ms delay, light and strong pushes (12,800 runs). +40 ms delay: 182/2560 falls, so keep end-to-end latency <= 20 ms. Columns `falls_*` / `ret_*` in `manifest.csv`; `pending` = not tested yet.
 
 | # | folder | what | s | sim return | footprint m | falls <=20 ms | falls 40 ms |
 |---|---|---|---|---|---|---|---|
@@ -35,3 +35,8 @@ Training data includes Motion Data by Bones Studio (https://bones.studio/). Use 
 | 18 | 04_spin_dance/18_macarena_001__A545 | Macarena (small hops, direction changes) | 27.52 | 0.9605 | 0.3x0.3 | 0/640 | 1/128 |
 | 19 | 05_airborne/19_exercise_1_001__A039 | Jumping jacks x3 | 6.06 | 0.9856 | 0.0x0.1 | 0/640 | 0/128 |
 | 20 | 05_airborne/20_dance_basic_cross_turn_full_R_001__A310_M | Crossed-leg 360 jump turn | 6.3 | 0.9697 | 0.2x0.1 | 0/640 | 27/128 |
+| 21 | 06_showcase/21_dance_basic_cross_turn_full_R_fast_002__A307 | Fast crossed-leg 360 jump turn | 4.84 | 0.9414 | 0.1x0.2 | pending | pending |
+| 22 | 06_showcase/22_high_jump_R_003__A379 | High jump in place | 4.26 | 0.9371 | 0.0x0.2 | pending | pending |
+| 23 | 06_showcase/23_say_so_003__A467 | Dance with fast spin and hand twists | 9.86 | 0.9352 | 0.3x0.3 | pending | pending |
+| 24 | 06_showcase/24_jog_avoid_bump_spin_270_R_001__A243_M | Jog and spin to dodge (needs ~6 m) | 8.4 | 0.9369 | 0.2x5.8 | pending | pending |
+| 25 | 06_showcase/25_buckets_R_001__A531 | Basketball jump shot | 8.08 | 0.9333 | 0.3x0.5 | pending | pending |

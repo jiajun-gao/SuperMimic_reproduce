@@ -50,6 +50,12 @@ GROUPS = [
   ("05_airborne", "Airborne challenges (try last)", [
     ("exercise_1_001__A039", "Jumping jacks x3"),
     ("dance_basic_cross_turn_full_R_001__A310_M", "Crossed-leg 360 jump turn")]),
+  ("06_showcase", "High-impact showcase (added 2026-12-05)", [
+    ("dance_basic_cross_turn_full_R_fast_002__A307", "Fast crossed-leg 360 jump turn"),
+    ("high_jump_R_003__A379", "High jump in place"),
+    ("say_so_003__A467", "Dance with fast spin and hand twists"),
+    ("jog_avoid_bump_spin_270_R_001__A243_M", "Jog and spin to dodge (needs ~6 m)"),
+    ("buckets_R_001__A531", "Basketball jump shot")]),
 ]
 
 names = json.load(open(f"{D}/motion_names.json"))
@@ -112,7 +118,7 @@ with open(f"{OUT}/manifest.csv", "w", newline="") as fh:
   w.writerows(rows)
 with open(f"{OUT}/README.md", "w") as fh:
   fh.write(
-    "# Real-G1 motion list (20 clips) - quick export\n\n"
+    "# Real-G1 motion list - quick export\n\n"
     "Policy: SuperMimic run lr25gj5b, final checkpoint (iteration 319k). Control at 50 Hz (dt 0.02 s).\n\n"
     "Each clip folder holds `reference.npz` (joint_pos/joint_vel [frames, 29] in `joint_names` order, root pose and "
     "velocities, quaternions wxyz), `deploy_contract.json` (observation layout, PD gains, action scale, heading "
