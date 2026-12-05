@@ -1,0 +1,97 @@
+{
+ "run_id": "d3chonww",
+ "run_name": "boneseed-a100-23992264",
+ "runner_cfg": {
+  "actor_hidden_dims": [
+   2048,
+   1024,
+   512,
+   256
+  ],
+  "actor_obs": "rep_state",
+  "buffer_size": 1000,
+  "critic_hidden_dims": [
+   256,
+   128
+  ],
+  "dynamics_hidden_dims": [
+   2048,
+   2048,
+   2048
+  ],
+  "headless": true,
+  "history_length": 1,
+  "latent_bc_weight": 0.1,
+  "latent_dim": 32,
+  "log_interval": 10,
+  "max_iterations": 80000,
+  "policy": {
+   "batch_size": 4096,
+   "beta2": 0.95,
+   "gamma": 0.99,
+   "grad_clip_value": 0.1,
+   "horizon": 32,
+   "lam": 0.95,
+   "lr": 0.0002,
+   "noise": 0.1,
+   "num_batches": 1,
+   "survival_masking": true
+  },
+  "replay_ratio": 16,
+  "representation": "gencoord",
+  "return_sampler": {
+   "explore": 0.5,
+   "gamma": 0.99,
+   "horizon": 20,
+   "keep": 0.1,
+   "memory": 256,
+   "steepness": 25
+  },
+  "run_name": "boneseed-a100-23992264",
+  "sampling_mode": "return",
+  "save_interval": 1000,
+  "slot_mix": {
+   "motion": 1,
+   "velocity": 0
+  },
+  "tasks": {
+   "velocity": {
+    "ang_vel_z_range": [
+     -3.14,
+     3.14
+    ],
+    "command_noise": [
+     0.5,
+     0.5,
+     0.785
+    ],
+    "lin_vel_x_range": [
+     -1.5,
+     1.5
+    ],
+    "lin_vel_y_range": [
+     -0.5,
+     0.5
+    ],
+    "window_frames": 25
+   }
+  },
+  "termination_softness": 0.05,
+  "wandb_project": "supermimic",
+  "wandb_run_path": null,
+  "wm": {
+   "batch_size": 2048,
+   "horizon": 8,
+   "lr": 0.0002,
+   "nominal_error_body_avel": 3.14,
+   "nominal_error_body_pos": 0.05,
+   "nominal_error_body_rot": 0.1,
+   "nominal_error_body_vel": 1,
+   "nominal_error_joint_pos": 0.1,
+   "nominal_error_joint_vel": 3.14,
+   "nominal_error_root_pose_ori": 0.02,
+   "nominal_error_root_pose_pos": 0.01,
+   "num_batches": 10
+  }
+ }
+}

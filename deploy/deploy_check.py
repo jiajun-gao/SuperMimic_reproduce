@@ -22,7 +22,7 @@ Two modes (one process per call; run_deploy_check.sh runs them all):
       heading offset, removed by start-up yaw alignment), gyro, joint pos/vel, last action,
       time step. Every step it compares the numpy obs and the ONNX action with the PyTorch path.
 
-  python deploy_check.py --mode stress --condition dr_noise --wandb-path E/supermimic/RUN \
+  python deploy_check.py --mode stress --condition dr_noise --run-config checkpoints/lr25gj5b_it319k/run_config.json \
       --ckpt-dir <dir with actor.pt + world_model.pt> --motion-dir <packed dir> --out-dir <dir>
 """
 
@@ -72,7 +72,9 @@ p = argparse.ArgumentParser()
 p.add_argument("--mode", choices=["stress", "onnx"], required=True)
 p.add_argument("--condition", default="nominal", choices=list(CONDITIONS))
 p.add_argument("--task", default="SuperMimic-GenCoord-G1")
-p.add_argument("--wandb-path", required=True)
+src_cfg = p.add_mutually_exclusive_group(required=True)
+src_cfg.add_argument("--wandb-path", help="entity/project/run_id: runner cfg from W&B")
+src_cfg.add_argument("--run-config", help="exported run config JSON (checkpoints/<run>/run_config.json), no W&B")
 p.add_argument("--ckpt-dir", required=True)
 p.add_argument("--motion-dir", required=True, help="small packed dir (make_subset.py)")
 p.add_argument("--out-dir", required=True)
@@ -90,10 +92,16 @@ t0 = time.time()
 os.makedirs(args.out_dir, exist_ok=True)
 cond = CONDITIONS[args.condition] if args.mode == "stress" else CONDITIONS["nominal"]
 
-import wandb  # noqa: E402
+if args.run_config:
+  exported = json.load(open(os.path.expanduser(args.run_config)))
+  runner_cfg = load_runner_cfg(exported)
+  run_name = exported.get("run_name", "")
+else:
+  import wandb  # noqa: E402
 
-run = wandb.Api().run(args.wandb_path)
-runner_cfg = load_runner_cfg(run.config)
+  run = wandb.Api().run(args.wandb_path)
+  runner_cfg = load_runner_cfg(run.config)
+  run_name = run.name
 check_representation_matches(args.task, runner_cfg.representation)
 
 names = json.load(open(os.path.join(args.motion_dir, "motion_names.json")))
@@ -281,7 +289,7 @@ def export_onnx() -> list[dict]:
       setattr(w, b, getattr(w, b)[s:e].clone())
     w._time_step_total = e - s
     path = _export_motion_graph(w, d, "policy.onnx")
-    meta = _tracking_metadata(base, run.name)
+    meta = _tracking_metadata(base, run_name)
     actor_terms = list(meta["observation_names"])
     goal_terms = [n for n in base.observation_manager.active_terms["goal"] if n != "motion_anchor_pos_b"]
     meta["observation_names"] = actor_terms + goal_terms

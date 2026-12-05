@@ -37,6 +37,12 @@ G1 is done in simulation. One job is queued: the stress test of the 20-clip real
    ```
 4. Continue with "Next steps" below. Job 24998874's result is the first thing to look at.
 
+**W&B-free mode (2026-12-04).** The repo copies of `delta/eval_tracking.py` and `deploy/deploy_check.py`
+accept `--run-config <json>` instead of `--wandb-path` (configs: `checkpoints/lr25gj5b_it319k/run_config.json`,
+`results/run_configs/`). The JSON-loaded config was checked equal to the W&B one; the GPU end-to-end test
+(`~/smo_eval/deploy/test_runconfig.sh`, W&B deliberately unreachable) is still to run after job 24998874.
+The live copy `~/smo_eval/deploy/deploy_check.py` was NOT changed (the queued job uses it); sync it afterwards.
+
 **Live copies vs this repo.** The scripts in this repo are copies. The copies that jobs actually ran, with
 absolute paths into them, are `/work/nvme/.../SuperMimic_official/delta/` (= `delta/`) and `~/smo_eval/`
 (= `analysis/`, `deploy/`). After job 24998874 finishes, make this repo the single source: run from

@@ -19,9 +19,11 @@ unofficial reproduction's `src/supermimic/eval/benchmark.py`, so the numbers are
 Clips are queued over at most --num-envs environments (env e plays clips e, e+N, ...), so this
 also works for the 142k-clip BONES-SEED packed directory.
 
-  python delta/eval_tracking.py --wandb-path <entity>/supermimic/<run_id> \
-      --ckpt-dir <local log dir with actor.pt + world_model.pt> \
+  python delta/eval_tracking.py --run-config checkpoints/lr25gj5b_it319k/run_config.json \
+      --ckpt-dir checkpoints/lr25gj5b_it319k \
       --motion-file '<glob of npz | packed dir>' --out results.json [--save-rollouts r.npz]
+
+  With W&B access instead: --wandb-path <entity>/supermimic/<run_id> [--ckpt-dir <dir>] (default: latest artifact).
 """
 
 from __future__ import annotations
@@ -48,7 +50,10 @@ from supermimic.tasks.task_spec import build_actor_obs_td
 
 p = argparse.ArgumentParser()
 p.add_argument("--task", default="SuperMimic-GenCoord-G1")
-p.add_argument("--wandb-path", required=True, help="entity/project/run_id (for the runner cfg)")
+src_cfg = p.add_mutually_exclusive_group(required=True)
+src_cfg.add_argument("--wandb-path", help="entity/project/run_id (runner cfg + default checkpoint from W&B)")
+src_cfg.add_argument("--run-config", help="exported run config JSON (e.g. checkpoints/<run>/run_config.json); "
+                     "no W&B access needed, requires --ckpt-dir")
 p.add_argument("--ckpt-dir", default=None, help="dir with actor.pt + world_model.pt; default: W&B latest")
 p.add_argument("--motion-file", required=True)
 p.add_argument("--num-envs", type=int, default=1024)
@@ -61,18 +66,27 @@ device = "cuda:0" if torch.cuda.is_available() else "cpu"
 t_start = time.time()
 
 # ---- runner cfg + checkpoint ------------------------------------------------------------
-import wandb  # noqa: E402
-
-run = wandb.Api().run(args.wandb_path)
-runner_cfg = load_runner_cfg(run.config)
-check_representation_matches(args.task, runner_cfg.representation)
-if args.ckpt_dir is None:
-  from supermimic.utils.wandb_artifacts import download_model_dir
-
-  ckpt_dir = str(download_model_dir(run))
-else:
+if args.run_config:
+  if args.ckpt_dir is None:
+    p.error("--run-config needs --ckpt-dir")
+  exported = json.load(open(os.path.expanduser(args.run_config)))
+  runner_cfg = load_runner_cfg(exported)
+  run_label, run_name = exported.get("run_id", args.run_config), exported.get("run_name", "")
   ckpt_dir = os.path.expanduser(args.ckpt_dir)
-print(f"[eval] run {args.wandb_path} ({run.name}), checkpoint {ckpt_dir}", flush=True)
+else:
+  import wandb  # noqa: E402
+
+  run = wandb.Api().run(args.wandb_path)
+  runner_cfg = load_runner_cfg(run.config)
+  run_label, run_name = args.wandb_path, run.name
+  if args.ckpt_dir is None:
+    from supermimic.utils.wandb_artifacts import download_model_dir
+
+    ckpt_dir = str(download_model_dir(run))
+  else:
+    ckpt_dir = os.path.expanduser(args.ckpt_dir)
+check_representation_matches(args.task, runner_cfg.representation)
+print(f"[eval] run {run_label} ({run_name}), checkpoint {ckpt_dir}", flush=True)
 
 # ---- motions ----------------------------------------------------------------------------
 src = os.path.expanduser(args.motion_file)
@@ -247,7 +261,7 @@ with torch.no_grad():
 res = [results[i] for i in range(n_clips)]
 tot = sum(r["steps"] for r in res)
 summary = {
-  "run": args.wandb_path,
+  "run": run_label,
   "checkpoint": ckpt_dir,
   "motion_file": args.motion_file,
   "clips": n_clips,

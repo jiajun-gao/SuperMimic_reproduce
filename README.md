@@ -80,7 +80,9 @@ export WANDB_ENTITY=<your W&B entity>          # scripts load runs as $WANDB_ENT
 export WANDB_BASE_URL=<your W&B host>          # only if not api.wandb.ai
 ```
 
-and replace `you@example.edu` in the `--mail-user` lines. Scripts carry absolute Delta paths
+and replace `you@example.edu` in the `--mail-user` lines. Without access to our (private) W&B runs, use the
+published checkpoint with `--run-config checkpoints/lr25gj5b_it319k/run_config.json --ckpt-dir
+checkpoints/lr25gj5b_it319k` in `delta/eval_tracking.py` and `deploy/deploy_check.py`. Scripts carry absolute Delta paths
 (`/work/hdd/bjdf/jgao15/...`, `~/smo_eval/...`) and the `bjdf-delta-gpu` account; edit them for another site.
 The W&B runs named below are private to the original account.
 
