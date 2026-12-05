@@ -22,3 +22,5 @@ deploy/select/big_moves.csv
 !deploy/motion_list/policy.onnx
 # BONES-SEED motion data must never be committed (license section 6)
 deploy/motion_list/**/reference.npz
+# final lr25gj5b checkpoint (weights + normalizer stats only, no motion data)
+!checkpoints/lr25gj5b_it319k/*.pt

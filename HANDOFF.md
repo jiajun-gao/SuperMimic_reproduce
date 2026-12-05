@@ -155,7 +155,8 @@ unset PYTHONPATH
 - Keep the attribution text of README "Data license and attribution" in any release, paper or demo page
   ("Training data includes Motion Data by Bones Studio", link to https://bones.studio/).
 - Use is non-commercial academic research; no use in hazardous environments requiring fail-safe performance.
-- `.gitignore` blocks `*.npz`, `*.npy`, `*.onnx` except `deploy/motion_list/policy.onnx`. Before every push,
+- `.gitignore` blocks `*.npz`, `*.npy`, `*.onnx`, `*.pt` except `deploy/motion_list/policy.onnx` and the final
+  checkpoint in `checkpoints/lr25gj5b_it319k/` (weights + normalizer stats only, checked 2026-12-04). Before every push,
   grep the tree for the owner's e-mail and W&B entity (patterns in the local CLAUDE.md, not in git) and check that
   no data file is staged.
 

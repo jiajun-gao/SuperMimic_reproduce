@@ -49,6 +49,7 @@ Re-evaluating `d3chonww` on the new simulator reproduced its old score (return 0
 | `analysis/` | BONES-SEED subsets and App. E feasibility check, checkpoint sweep and failure-onset diagnosis, training curves, metadata-based content audit |
 | `deploy/` | `deploy_check.py`: ONNX export + closed loop from onnxruntime with a numpy observation builder, and stress tests (DR, noise, latency, pushes). `select/`: motion candidate selection for the real robot. `set3/`: the 20-clip real-robot test set. `page/`: report page source |
 | `deploy/motion_list/` | **The 20 real-G1 test motions**: policy-only `policy.onnx` (input `obs`, output `actions`), one `deploy_contract.json` per clip in 5 groups, `manifest.csv`. The motion references (`reference.npz`) are not included (BONES-SEED license); regenerate them with `deploy/set3/export_quick.py --refs-only` |
+| `checkpoints/lr25gj5b_it319k/` | **The final checkpoint** used on the robot (`actor.pt`, `world_model.pt`, `critic.pt`, 79 MB) with a model card |
 | `HANDOFF.md` | Current status, where every file lives on Delta, next steps, and a start guide for whoever takes over |
 | `upstream/` | The official code as submodules: `supermimic` @ deaf759, `mjlab_research` @ 6ea3e57 (siblings) |
 | `patches/` | Our only change to upstream code: an LR schedule (cosine/linear) for the SuperMimic runner, for both upstream versions used |
